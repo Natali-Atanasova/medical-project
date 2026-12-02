@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: meddocs-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: MEDICAL_DB
+        value: /data/app.db
+      - key: MEDICAL_STORAGE
+        value: /data/storage
+      - key: MEDICAL_HMAC_KEY
+        generateValue: true

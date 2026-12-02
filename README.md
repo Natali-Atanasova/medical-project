@@ -8,12 +8,11 @@ Medical Project/
 │  ├─ synthetic/            ЕДИНСТВЕНИЯТ синтетичен набор: 3000 v3-fixed документа, 3 вида бланки,
 │  │                        5 специалности; clean/, photo/, labels.jsonl, rec_crops/, rec_*.txt, det_*.txt
 │  ├─ print_set/            50-те отпечатани листа: PDF + верен текст (основа на OCR теста)
-│  ├─ real_photos/
-│  │  ├─ originals/         истинските снимки в пълно качество: dnevna/, lampa/, namachkani/
-│  │  └─ test_set/          изправени копия по страници + manifest.jsonl + REPORT.md + _rejected/
+│  ├─ real_photos/test_set/ 147 изправени снимки + manifest.jsonl + REPORT.md
 │  └─ real_documents/       истински медицински документи (САМО локално, само за тест)
-├─ archive/legacy_data/     старите v2/v3 набори — само история, не се ползват
 ├─ app/                     локалното приложение (база, API, UI) — виж app/README.md
+├─ Dockerfile, render.yaml  публичен demo (Render / Docker) — виж DEPLOY.md
+├─ DEPLOY.md                как да го пуснеш публично
 ├─ results/                 отчети: classification_v3/, field_evaluation*, fusion/, ocr_evaluation*/, rapidocr*/
 ├─ configs/                 rec_bg_finetune.yml (дообучаване на четеца, виж TRAINING.md)
 ├─ tools/PaddleOCR/         (сваля се, виж TRAINING.md)
@@ -28,8 +27,7 @@ Medical Project/
 
 Правило: **обучение само върху `data/synthetic`; тест само върху `data/real_photos/test_set` и `data/real_documents`.**
 Синтетичният набор е **един** — `data/synthetic` (v3-fixed); `real_photos`/`real_documents` са тестови активи, не втори тренировъчен набор.
-`data/real_photos` е от v2 страниците и покрива 3 специалности — ползва се като OCR регресия, не като 5-класов тест.
-`archive/legacy_data` пази старите набори; нищо в кода не ги ползва по подразбиране.
+`data/real_photos/test_set` е от v2 страниците и покрива 3 специалности — ползва се като OCR регресия, не като 5-класов тест.
 
 ## Стартиране
 
@@ -59,9 +57,14 @@ python generate_dataset_v3.py --n 3000 --out data/synthetic   # каноничн
 - SQLite + локална папка за снимки; без облак.
 - ЕГН се заменя с `[ЕГН]` в разчетения текст; в `fields_json` стои само маскирано.
 
-Пълно описание и ограничения: [app/README.md](app/README.md). Това е локална MVP база — без TLS, CSRF,
+Пълно описание и ограничения: [app/README.md](app/README.md). Това е локална MVP база — без CSRF,
 rate limiting, криптиране на снимките и production база; за реален продукт са нужни Postgres/обектно хранилище,
 Key Vault/HSM, DPIA и правен преглед.
+
+**Публичен demo:** [DEPLOY.md](DEPLOY.md). GitHub Pages не може да изпълнява Python/OCR; за постоянен публичен
+URL — Render (`render.yaml` + `Dockerfile`) или Hugging Face Spaces. За GitHub-hosted опит:
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Natali-Atanasova/medical-project)
+(изисква GitHub профил; порт 8765 → Public, ако трябва да е достъпен за други).
 
 Резултат:
 
@@ -158,6 +161,8 @@ python export_paddle_data.py --data data/synthetic --dict tools/PaddleOCR/ppocr/
 
 ## Истински снимки → тестов набор (`prepare_photos.py`)
 
+**Тестовият набор вече е готов** в `data/real_photos/test_set/` (147 снимки). Оригиналите бяха премахнати при compression; ако някога добавиш нови снимки, върни ги в `data/real_photos/originals/<условие>/` и пусни `prepare_photos.py scan/build`.
+
 Снимките се слагат в `data/real_photos/originals/<условие>/` в какъвто и да е ред. Прехвърляй ги по кабел или Google Drive (оригинално качество), **не през Discord/Viber/Messenger**: те смаляват снимките.
 
 ```
@@ -215,11 +220,6 @@ python classify.py predict снимка.jpg --tessdata tessdata
 - Ограничение: всички истински документи са от една специалност — трябват и от другите четири.
 - Забележка: `mask_leaks` маха специалността/диагнозата/МКБ, но не и жизнените показатели (v2) или кода
   на специалността (v3); затова „без издайници“ не е напълно чист (виж CLASSIFICATION_V3.md).
-
-v2 (3 специалности) — `classification/RESULTS.md`:
-- **Само по картинката:** 33% върху истинските снимки, т.е. случайно познаване.
-- **OCR + буквени n-грами + Logistic Regression с OCR шум:** 100% върху 147 истински снимки.
-- **Стрес тест:** при 90% OCR грешки буквените модели с аугментация държат 96–98%, а моделите по думи падат до 44–67%.
 
 ## Търсене без да се показва ЕГН
 
