@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedDocs · публичен demo</title>
+<link rel="stylesheet" href="app.css">
+<style>
+  .view[hidden]{display:none}
+  .demo-thumb{max-width:240px;width:100%;border-radius:14px;border:1px solid var(--line);margin-top:12px}
+  .demo-banner{background:#ecfeff;border:1px solid #a5f3fc;color:#155e75;border-radius:12px;padding:12px 14px;margin-bottom:18px;font-size:13.5px}
+  .demo-banner b{color:#0f766e}
+  .demo-pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
+  .doc-sample{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+  .doc-sample .sample-img{flex:0 0 240px}
+  .doc-sample .sample-text{flex:1;min-width:240px}
+  .view .card:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="logo">✓</span><span>MedDocs<small>ПУБЛИЧЕН UI DEMO</small></span></div>
+    <nav class="nav">
+      <a href="#dashboard" data-view="dashboard" class="active"><span>▦</span><span>Документи</span></a>
+      <a href="#capture" data-view="capture"><span>◉</span><span>Снимай</span></a>
+      <a href="#search" data-view="search"><span>⌕</span><span>Търсене по ЕГН</span></a>
+      <a href="#audit" data-view="audit"><span>≡</span><span>Одит</span></a>
+    </nav>
+    <div class="grow"></div>
+    <div class="userbox">
+      <div class="avatar">D</div>
+      <div class="who"><b>Demo доктор</b><span>статичен demo</span></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
+      <div class="title" id="pageTitle">Документи</div>
+      <div class="spacer"></div>
+      <span class="badge neutral">GitHub Pages · UI demo</span>
+    </header>
+
+    <main class="content">
+      <div class="demo-banner">
+        <b>Това е статичен UI demo</b> — камерата, рамката и blur detection работят в браузъра.
+        OCR/качването изискват Python сървър: <a href="https://codespaces.new/Natali-Atanasova/medical-project">Codespaces</a>
+        или <a href="https://github.com/Natali-Atanasova/medical-project/blob/main/DEPLOY.md">Render/Docker</a>.
+        Всички данни тук са синтетични; истинските документи не са публични.
+      </div>
+
+      <!-- DASHBOARD -->
+      <section class="view" id="view-dashboard">
+        <section class="card hero">
+          <div><h1>Здравей, докторе.</h1>
+            <p>Снимай документа с камерата или качи снимка. В пълното приложение OCR извлича ЕГН, №, дати и МКБ и маркира съмнителните полета.</p></div>
+          <div class="actions">
+            <a class="btn light" href="#capture" data-view="capture">◉ Снимай с камера</a>
+            <a class="btn ghost" href="#document" data-doc="2">Виж примерен документ</a>
+          </div>
+        </section>
+
+        <div class="stats">
+          <div class="stat"><div class="n">3</div><div class="l">Документи</div></div>
+          <div class="stat warn"><div class="n">1</div><div class="l">За проверка</div></div>
+          <div class="stat"><div class="n">2</div><div class="l">Пациенти</div></div>
+          <div class="stat ok"><div class="n">0</div><div class="l">Обработват се</div></div>
+        </div>
+
+        <div class="grid cols-2">
+          <div class="card"><h2>Live camera demo</h2>
+            <p class="muted">Пробвай реално разпознаване на рамка и размазване. Натисни „Снимай“.</p>
+            <a class="btn" href="#capture" data-view="capture">Отвори камерата</a></div>
+          <div class="card"><h2>Търсене по ЕГН</h2>
+            <p class="muted">Демо ЕГН <code>9203164090</code>. В пълното приложение ЕГН не се пази — HMAC токен.</p>
+            <a class="btn secondary" href="#search" data-view="search">Към търсенето</a></div>
+        </div>
+
+        <div class="card">
+          <h2>Последни документи</h2>
+          <div class="table-wrap"><table>
+            <thead><tr><th>№</th><th>Пациент</th><th>Специалност</th><th>Статус</th><th>Качен</th></tr></thead>
+            <tbody>
+              <tr><td><a class="doc-link" href="#document" data-doc="2">#2</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge warn">за проверка</span></td><td class="muted small">demo</td></tr>
+              <tr><td><a class="doc-link" href="#document" data-doc="1">#1</a></td><td>—</td><td>друго / неясно</td><td><span class="badge warn">за проверка</span></td><td class="muted small">demo</td></tr>
+              <tr><td><a class="doc-link" href="#document" data-doc="5">#5</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge ok">готово</span></td><td class="muted small">demo</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- CAPTURE -->
+      <section class="view" id="view-capture" hidden>
+        <h1>Снимай документа</h1>
+        <p class="sub">Постави листа в рамката. Приложението следи острота, светлина, движение и площта на листа; при добра рамка може да заснеме автоматично.</p>
+        <div class="camera-layout">
+          <div class="card camera-card">
+            <div class="camera-wrap" id="cameraWrap">
+              <video id="video" autoplay playsinline muted></video>
+              <canvas id="overlay"></canvas>
+              <div class="guide" id="guide"></div>
+              <div class="camera-empty" id="cameraEmpty"><div><div style="font-size:40px">📷</div><b>Камерата е спряна</b><div class="small">Натисни „Стартирай камерата“.</div></div></div>
+              <div class="camera-hud">
+                <div class="status" id="status">Камерата е спряна.</div>
+                <div class="metrics">
+                  <span class="metric" id="mSharp">Острота <b>—</b></span>
+                  <span class="metric" id="mLight">Светлина <b>—</b></span>
+                  <span class="metric" id="mMotion">Движение <b>—</b></span>
+                  <span class="metric" id="mPage">Лист <b>—</b></span>
+                </div>
+              </div>
+            </div>
+            <div class="camera-controls">
+              <button class="btn" id="startBtn" type="button">▶ Стартирай камерата</button>
+              <button class="btn secondary" id="stopBtn" type="button" disabled>Спри</button>
+              <button class="btn secondary" id="switchBtn" type="button" disabled>Обърни камерата</button>
+              <button class="btn" id="snapBtn" type="button" disabled>◉ Заснеми</button>
+              <div class="spacer"></div>
+              <label class="check"><input id="autoCapture" type="checkbox" checked> авто-заснемане</label>
+            </div>
+            <p class="small muted" style="margin:10px 0 0">Камерата работи на <b>HTTPS</b> (GitHub Pages е HTTPS). Снимката тук е demo — OCR не се изпраща към сървър.</p>
+            <hr>
+            <label>Качи снимка вместо камера</label>
+            <input id="fallbackFile" type="file" accept="image/*" capture="environment">
+          </div>
+          <aside class="card tips">
+            <h2>Как да снимаш</h2>
+            <ol><li>Листът да е в рамката, без да излиза.</li><li>Равномерна светлина; без сянка от телефона.</li><li>Дръж неподвижно; изчакай зелената рамка.</li><li>Ако е размазано — натисни леко за фокус.</li></ol>
+            <div class="note"><b>Blur detection:</b> дисперсия на Лапласиан на живо. Под прага авто-заснемането не стартира.</div>
+          </aside>
+        </div>
+
+        <div class="card" id="captureResult" hidden>
+          <div class="toolbar"><h2 style="margin:0">Примерен резултат от OCR</h2><div class="spacer"></div><span class="demo-pill">demo</span></div>
+          <div class="doc-sample">
+            <div class="sample-img"><img class="demo-thumb" src="demo-doc.jpg" alt="синтетичен документ"></div>
+            <div class="sample-text">
+              <p><b>Катя Радославова Бонева</b> · Ендокринология</p>
+              <div class="kv-grid">
+                <div class="kv"><div class="k">ЕГН</div><div class="v">******4090</div></div>
+                <div class="kv"><div class="k">№ лист</div><div class="v">67565731</div></div>
+                <div class="kv"><div class="k">Дати</div><div class="v">08.05.2006</div></div>
+                <div class="kv"><div class="k">МКБ</div><div class="v">E05.0</div></div>
+              </div>
+              <p class="small muted">Пълното приложение извлича полетата и отваря документа за проверка.</p>
+              <a class="btn secondary" href="#document" data-doc="2">Виж документа</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCUMENT -->
+      <section class="view" id="view-document" hidden>
+        <p><a href="#dashboard" data-view="dashboard">← Документи</a></p>
+        <div class="toolbar">
+          <div><h1 style="margin:0">Документ #2</h1><div class="muted small">demo-doc.jpg · синтетичен</div></div>
+          <div class="spacer"></div><span class="badge warn">за проверка</span>
+        </div>
+        <div class="card">
+          <div class="patient-head">
+            <div class="avatar">КБ</div>
+            <div><h2 style="margin:0">Катя Радославова Бонева</h2><div class="muted small">Специалност: <b>Ендокринология</b></div></div>
+          </div>
+          <div class="kv-grid">
+            <div class="kv"><div class="k">ЕГН</div><div class="v">******4090 <span class="badge warn">проверка</span></div></div>
+            <div class="kv"><div class="k">№ лист</div><div class="v">67565731</div></div>
+            <div class="kv"><div class="k">Дати</div><div class="v">08.05.2006</div></div>
+            <div class="kv"><div class="k">МКБ</div><div class="v">E05.0</div></div>
+          </div>
+        </div>
+        <div class="card"><h2>Качество на снимката</h2>
+          <div class="toolbar"><span class="muted small">Измерено на сървъра при качване.</span><div class="spacer"></div><span class="badge ok">качеството е добро</span></div>
+          <div class="quality-grid">
+            <div class="q"><div class="n">252.6</div><div class="l">Острота</div><div class="small muted">високо е добре</div></div>
+            <div class="q"><div class="n">201.8</div><div class="l">Яркост</div><div class="small muted">50–240</div></div>
+            <div class="q"><div class="n">20.7</div><div class="l">Контраст</div><div class="small muted">високо е добре</div></div>
+            <div class="q"><div class="n">76%</div><div class="l">Площ на листа</div><div class="small muted">колко от кадъра е листът</div></div>
+          </div>
+        </div>
+        <div class="card"><h2>Разчетен текст <span class="muted small">(ЕГН е скрито)</span></h2>
+          <pre>Медицински център „Евромедикус“
+Лекар: д-р Десислава Генчева, специалност: Ендокринология, Уин: 0167834081
+Пациент: Катя Радославова Бонева, Егн: [ЕГН], възраст: 31 г.
+Адрес: гр. Варна
+АНАМНЕЗА:
+Оплаквания от: ...
+ОБЕКТИВНО СЪСТОЯНИЕ:
+...
+ДИАГНОЗА (МКБ-10):
+Основна: E05.0 - Тиреотоксикоза с дифузна гуша
+ТЕРАПИЯ:
+...</pre>
+        </div>
+        <div class="card"><img class="demo-thumb" src="demo-doc.jpg" alt="синтетичен документ"></div>
+      </section>
+
+      <!-- SEARCH -->
+      <section class="view" id="view-search" hidden>
+        <h1>Търсене по ЕГН</h1>
+        <p class="sub">Демонстрация без сървър: пробвай <code>9203164090</code>. В пълното приложение ЕГН не се пази — изчислява се HMAC токен.</p>
+        <div class="card">
+          <form class="form-row" id="demoSearchForm">
+            <div><label>ЕГН (10 цифри)</label><input type="text" id="demoEgn" maxlength="14" inputmode="numeric" placeholder="9203164090" required></div>
+            <button class="btn" type="submit">⌕ Търси</button>
+          </form>
+        </div>
+        <div id="searchResult"></div>
+      </section>
+
+      <!-- AUDIT -->
+      <section class="view" id="view-audit" hidden>
+        <h1>Одит</h1>
+        <p class="sub">Append-only; ЕГН не влиза в одита. Това е статичен пример.</p>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>Време</th><th>Кой</th><th>Действие</th><th>Пациент</th><th>Документ</th><th>IP</th><th>Детайл</th></tr></thead>
+          <tbody>
+            <tr><td class="muted small">demo</td><td>doctor</td><td><b>login</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
+            <tr><td class="muted small">demo</td><td>doctor</td><td><b>upload</b></td><td>—</td><td>2</td><td>127.0.0.1</td><td class="muted small">sha256=7b0d…</td></tr>
+            <tr><td class="muted small">demo</td><td>doctor</td><td><b>ocr_done</b></td><td>Катя Радославова Бонева</td><td>2</td><td>127.0.0.1</td><td class="muted small">egn=******4090; quality=ok</td></tr>
+            <tr><td class="muted small">demo</td><td>doctor</td><td><b>search</b></td><td>Катя Радославова Бонева</td><td>—</td><td>127.0.0.1</td><td class="muted small">last4=4090</td></tr>
+            <tr><td class="muted small">demo</td><td>admin</td><td><b>login</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
+          </tbody>
+        </table></div></div>
+      </section>
+    </main>
+  </div>
+</div>
+<script src="demo.js" defer></script>
+<script src="capture-demo.js" defer></script>
+</body>
+</html>

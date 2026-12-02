@@ -66,6 +66,9 @@ URL — Render (`render.yaml` + `Dockerfile`) или Hugging Face Spaces. За G
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Natali-Atanasova/medical-project)
 (изисква GitHub профил; порт 8765 → Public, ако трябва да е достъпен за други).
 
+**Публичен UI demo (GitHub Pages):** <https://natali-atanasova.github.io/medical-project/> — статично;
+камерата/рамката/blur detection работят в браузъра, OCR/качването — в пълното приложение (Codespaces/Render).
+
 Резултат:
 
 | Файл | Какво е |

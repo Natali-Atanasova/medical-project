@@ -1,5 +1,13 @@
 # Публичен demo
 
+## GitHub Pages — статичен UI demo
+
+<https://natali-atanasova.github.io/medical-project/>
+
+Работи без сървър: dashboard, примерен документ, търсене, одит и **live camera + blur/frame detection**
+в браузъра. OCR/качването не работят на Pages (няма Python backend); за тях ползвай Codespaces/Render.
+Всички данни в demo са синтетични.
+
 ## Кратко: какво GitHub може и какво не
 
 - **GitHub repository** — кодът е публичен: <https://github.com/Natali-Atanasova/medical-project>.
