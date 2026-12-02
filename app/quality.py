@@ -24,6 +24,15 @@ def measure(path: str) -> dict:
         brightness = float(g.mean())
         contrast = float(g.std())
         glare = float((g >= 250).mean())
+        # локален контраст: медиана на std по 32x32 блокове; глобалният std е подвеждащ при голям фон
+        try:
+            bs = 32
+            vals = [float(g[y:y + bs, x:x + bs].std())
+                    for y in range(0, g.shape[0] - bs + 1, bs)
+                    for x in range(0, g.shape[1] - bs + 1, bs)]
+            local_contrast = float(np.median(vals)) if vals else 0.0
+        except Exception:
+            local_contrast = 0.0
         # площ на най-голямата светла област (листът)
         try:
             _, th = cv2.threshold(g, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
@@ -32,8 +41,8 @@ def measure(path: str) -> dict:
         except Exception:
             area = 0.0
         return dict(blur=round(lap, 1), brightness=round(brightness, 1),
-                    contrast=round(contrast, 1), page_area=round(float(area), 3),
-                    glare=round(glare, 4))
+                    contrast=round(contrast, 1), local_contrast=round(local_contrast, 1),
+                    page_area=round(float(area), 3), glare=round(glare, 4))
     except Exception:
         return {}
 
@@ -49,7 +58,7 @@ def verdict(q: dict) -> tuple[bool, list[str]]:
         reasons.append("тъмно")
     elif q.get("brightness", 128) > 242:
         reasons.append("твърде светло")
-    if q.get("contrast", 50) < 14:
+    if q.get("contrast", 50) < 24 or q.get("local_contrast", 99) < 6:
         reasons.append("слаб контраст")
     if q.get("glare", 0) > 0.25:
         reasons.append("отблясък")

@@ -269,20 +269,32 @@ def fields_cards(fields: dict) -> str:
         for k, v, rev in items) + "</div>"
 
 
-def quality_cards(q: dict) -> str:
+def quality_cards(q: dict, ocr_review: bool = False) -> str:
     if not q:
         return "<p class='muted small'>Няма измерено качество.</p>"
     ok, reasons = quality.verdict(q)
+    contrast = q.get("contrast", 99)
+    local = q.get("local_contrast", "—")
+    contrast_hint = "нисък" if isinstance(contrast, (int, float)) and contrast < 24 else "високо е добре"
+    local_hint = ("нисък за текст" if isinstance(local, (int, float)) and local < 6
+                  else ("важно за текст" if isinstance(local, (int, float)) else "няма данни"))
     items = [("Острота", q.get("blur"), "високо е добре"),
              ("Яркост", q.get("brightness"), "50–240"),
-             ("Контраст", q.get("contrast"), "високо е добре"),
+             ("Контраст", contrast, contrast_hint),
+             ("Локален контраст", local, local_hint),
              ("Площ на листа", f"{q.get('page_area', 0) * 100:.0f}%", "колко от кадъра е листът"),
              ("Отблясък", f"{q.get('glare', 0) * 100:.0f}%", "под 25%")]
     cards = "".join(f"<div class='q'><div class='n'>{esc(v)}</div><div class='l'>{esc(k)}</div>"
                     f"<div class='small muted'>{esc(h)}</div></div>" for k, v, h in items)
-    note = ("<span class='badge ok'>качеството е добро</span>" if ok
-            else f"<span class='badge warn'>внимание: {esc(', '.join(reasons))}</span>")
-    return f"<div class='toolbar'><span class='muted small'>Измерено на сървъра при качване.</span>" \
+    if ocr_review:
+        extra = f" · технически: {esc(', '.join(reasons))}" if reasons else ""
+        note = ("<span class='badge warn'>OCR изисква проверка</span> "
+                f"<span class='small muted'>техническите метрики не гарантират правилен OCR{extra}</span>")
+    elif ok:
+        note = "<span class='badge ok'>техническите метрики са в норма</span>"
+    else:
+        note = f"<span class='badge warn'>внимание: {esc(', '.join(reasons))}</span>"
+    return f"<div class='toolbar'><span class='muted small'>Технически метрики от снимката.</span>" \
            f"<div class='spacer'></div>{note}</div><div class='quality-grid'>{cards}</div>"
 
 
@@ -324,7 +336,7 @@ setTimeout(poll, 1200);
       {('<div class="err" style="margin-top:14px">OCR грешка. Виж server лога.</div>') if doc['status'] == 'error' else ''}
       {fh}
     </div>
-    <div class='card'><h2>Качество на снимката</h2>{quality_cards(q)}</div>
+    <div class='card'><h2>Технически метрики на снимката</h2>{quality_cards(q, bool(doc['review']))}</div>
     <div class='card'><h2>Разчетен текст <span class='muted small'>(ЕГН е скрито)</span></h2>
       <pre>{esc(text)}</pre></div>
     {poll}"""

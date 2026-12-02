@@ -1,4 +1,4 @@
-/* Live capture: camera preview, document frame, blur/light/motion checks, auto-capture. */
+﻿/* Live capture: camera preview, document frame, blur/light/motion checks, auto-capture. */
 (function () {
   const $ = (id) => document.getElementById(id);
   const video = $("video");
@@ -27,12 +27,12 @@
   let busy = false;
   let facing = "environment";
 
-  // Прагове (при 320x240). Показани са и на екрана; при нужда се настройват.
-  const SHARP_MIN = 42;       // дисперсия на Лапласиан
-  const MOTION_MAX = 7.5;     // средна разлика между кадрите
+  // ÐŸÑ€Ð°Ð³Ð¾Ð²Ðµ (Ð¿Ñ€Ð¸ 320x240). ÐŸÐ¾ÐºÐ°Ð·Ð°Ð½Ð¸ ÑÐ° Ð¸ Ð½Ð° ÐµÐºÑ€Ð°Ð½Ð°; Ð¿Ñ€Ð¸ Ð½ÑƒÐ¶Ð´Ð° ÑÐµ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹Ð²Ð°Ñ‚.
+  const SHARP_MIN = 42;       // Ð´Ð¸ÑÐ¿ÐµÑ€ÑÐ¸Ñ Ð½Ð° Ð›Ð°Ð¿Ð»Ð°ÑÐ¸Ð°Ð½
+  const MOTION_MAX = 7.5;     // ÑÑ€ÐµÐ´Ð½Ð° Ñ€Ð°Ð·Ð»Ð¸ÐºÐ° Ð¼ÐµÐ¶Ð´Ñƒ ÐºÐ°Ð´Ñ€Ð¸Ñ‚Ðµ
   const BRIGHT_MIN = 65, BRIGHT_MAX = 240;
-  const CONTRAST_MIN = 16;
-  const PAGE_MIN = 0.12;      // дял светли пиксели
+  const CONTRAST_MIN = 24;
+  const PAGE_MIN = 0.12;      // Ð´ÑÐ» ÑÐ²ÐµÑ‚Ð»Ð¸ Ð¿Ð¸ÐºÑÐµÐ»Ð¸
   const GOOD_FRAMES = 5;
 
   function setStatus(text, kind) {
@@ -65,17 +65,17 @@
     if (snapBtn) snapBtn.disabled = true;
     if (overlayCtx) overlayCtx.clearRect(0, 0, overlay.width, overlay.height);
     if (guide) guide.classList.remove("good");
-    setStatus("Камерата е спряна.", "");
+    setStatus("ÐšÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð° Ðµ ÑÐ¿Ñ€ÑÐ½Ð°.", "");
     prevGray = null; goodFrames = 0;
   }
 
   async function startCamera() {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-      setStatus("Браузърът не дава достъп до камера. Използвай „Качи снимка“ по-долу.", "bad");
+      setStatus("Ð‘Ñ€Ð°ÑƒÐ·ÑŠÑ€ÑŠÑ‚ Ð½Ðµ Ð´Ð°Ð²Ð° Ð´Ð¾ÑÑ‚ÑŠÐ¿ Ð´Ð¾ ÐºÐ°Ð¼ÐµÑ€Ð°. Ð˜Ð·Ð¿Ð¾Ð»Ð·Ð²Ð°Ð¹ â€žÐšÐ°Ñ‡Ð¸ ÑÐ½Ð¸Ð¼ÐºÐ°â€œ Ð¿Ð¾-Ð´Ð¾Ð»Ñƒ.", "bad");
       return;
     }
     stopCamera();
-    setStatus("Заявка за камера...", "");
+    setStatus("Ð—Ð°ÑÐ²ÐºÐ° Ð·Ð° ÐºÐ°Ð¼ÐµÑ€Ð°...", "");
     try {
       const primary = {
         audio: false,
@@ -94,10 +94,10 @@
       if (switchBtn) switchBtn.disabled = false;
       if (snapBtn) snapBtn.disabled = false;
       resizeOverlay();
-      setStatus("Насочи камерата към листа.", "");
+      setStatus("ÐÐ°ÑÐ¾Ñ‡Ð¸ ÐºÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð° ÐºÑŠÐ¼ Ð»Ð¸ÑÑ‚Ð°.", "");
       timer = setInterval(analyze, 160);
     } catch (e) {
-      setStatus("Няма достъп до камерата. На localhost/HTTPS ли е страницата? " + (e && e.name ? e.name : e), "bad");
+      setStatus("ÐÑÐ¼Ð° Ð´Ð¾ÑÑ‚ÑŠÐ¿ Ð´Ð¾ ÐºÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð°. ÐÐ° localhost/HTTPS Ð»Ð¸ Ðµ ÑÑ‚Ñ€Ð°Ð½Ð¸Ñ†Ð°Ñ‚Ð°? " + (e && e.name ? e.name : e), "bad");
       stopCamera();
     }
   }
@@ -157,10 +157,10 @@
     const steady = motion <= MOTION_MAX;
     const good = pageOk && lightOk && sharpOk && steady;
 
-    setMetric(metrics.sharp, "Острота <b>" + Math.round(lapVar) + "</b>", sharpOk ? "ok" : "warn");
-    setMetric(metrics.light, "Светлина <b>" + Math.round(mean) + "</b>", lightOk ? "ok" : "warn");
-    setMetric(metrics.motion, "Движение <b>" + motion.toFixed(1) + "</b>", steady ? "ok" : "warn");
-    setMetric(metrics.page, "Лист <b>" + Math.round(pageFrac * 100) + "%</b>", pageOk ? "ok" : "warn");
+    setMetric(metrics.sharp, "ÐžÑÑ‚Ñ€Ð¾Ñ‚Ð° <b>" + Math.round(lapVar) + "</b>", sharpOk ? "ok" : "warn");
+    setMetric(metrics.light, "Ð¡Ð²ÐµÑ‚Ð»Ð¸Ð½Ð° <b>" + Math.round(mean) + "</b>", lightOk ? "ok" : "warn");
+    setMetric(metrics.motion, "Ð”Ð²Ð¸Ð¶ÐµÐ½Ð¸Ðµ <b>" + motion.toFixed(1) + "</b>", steady ? "ok" : "warn");
+    setMetric(metrics.page, "Ð›Ð¸ÑÑ‚ <b>" + Math.round(pageFrac * 100) + "%</b>", pageOk ? "ok" : "warn");
 
     if (guide) guide.classList.toggle("good", good);
     if (overlayCtx) {
@@ -178,32 +178,32 @@
     }
 
     if (!pageOk) {
-      setStatus("Насочи камерата към листа — рамката трябва да е върху документа.", "warn");
+      setStatus("ÐÐ°ÑÐ¾Ñ‡Ð¸ ÐºÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð° ÐºÑŠÐ¼ Ð»Ð¸ÑÑ‚Ð° â€” Ñ€Ð°Ð¼ÐºÐ°Ñ‚Ð° Ñ‚Ñ€ÑÐ±Ð²Ð° Ð´Ð° Ðµ Ð²ÑŠÑ€Ñ…Ñƒ Ð´Ð¾ÐºÑƒÐ¼ÐµÐ½Ñ‚Ð°.", "warn");
       goodFrames = 0; return;
     }
     if (!lightOk) {
-      setStatus(mean < BRIGHT_MIN ? "Твърде тъмно — включи лампа или се приближи до светлина."
-                : mean > BRIGHT_MAX ? "Твърде светло — избягвай пряка светлина/отблясък."
-                : "Слаб контраст — постави листа на равномерен фон.", "warn");
+      setStatus(mean < BRIGHT_MIN ? "Ð¢Ð²ÑŠÑ€Ð´Ðµ Ñ‚ÑŠÐ¼Ð½Ð¾ â€” Ð²ÐºÐ»ÑŽÑ‡Ð¸ Ð»Ð°Ð¼Ð¿Ð° Ð¸Ð»Ð¸ ÑÐµ Ð¿Ñ€Ð¸Ð±Ð»Ð¸Ð¶Ð¸ Ð´Ð¾ ÑÐ²ÐµÑ‚Ð»Ð¸Ð½Ð°."
+                : mean > BRIGHT_MAX ? "Ð¢Ð²ÑŠÑ€Ð´Ðµ ÑÐ²ÐµÑ‚Ð»Ð¾ â€” Ð¸Ð·Ð±ÑÐ³Ð²Ð°Ð¹ Ð¿Ñ€ÑÐºÐ° ÑÐ²ÐµÑ‚Ð»Ð¸Ð½Ð°/Ð¾Ñ‚Ð±Ð»ÑÑÑŠÐº."
+                : "Ð¡Ð»Ð°Ð± ÐºÐ¾Ð½Ñ‚Ñ€Ð°ÑÑ‚ â€” Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸ Ð»Ð¸ÑÑ‚Ð° Ð½Ð° Ñ€Ð°Ð²Ð½Ð¾Ð¼ÐµÑ€ÐµÐ½ Ñ„Ð¾Ð½.", "warn");
       goodFrames = 0; return;
     }
     if (!sharpOk) {
-      setStatus("Размазано — задръж телефона неподвижно и натисни леко за фокус.", "warn");
+      setStatus("Ð Ð°Ð·Ð¼Ð°Ð·Ð°Ð½Ð¾ â€” Ð·Ð°Ð´Ñ€ÑŠÐ¶ Ñ‚ÐµÐ»ÐµÑ„Ð¾Ð½Ð° Ð½ÐµÐ¿Ð¾Ð´Ð²Ð¸Ð¶Ð½Ð¾ Ð¸ Ð½Ð°Ñ‚Ð¸ÑÐ½Ð¸ Ð»ÐµÐºÐ¾ Ð·Ð° Ñ„Ð¾ÐºÑƒÑ.", "warn");
       goodFrames = 0; return;
     }
     if (!steady) {
-      setStatus("Задръж неподвижно за момент...", "warn");
+      setStatus("Ð—Ð°Ð´Ñ€ÑŠÐ¶ Ð½ÐµÐ¿Ð¾Ð´Ð²Ð¸Ð¶Ð½Ð¾ Ð·Ð° Ð¼Ð¾Ð¼ÐµÐ½Ñ‚...", "warn");
       goodFrames = 0; return;
     }
 
     goodFrames++;
     if (autoEl && autoEl.checked && goodFrames >= GOOD_FRAMES) {
-      setStatus("Добре — заснемане...", "good");
+      setStatus("Ð”Ð¾Ð±Ñ€Ðµ â€” Ð·Ð°ÑÐ½ÐµÐ¼Ð°Ð½Ðµ...", "good");
       capture();
       return;
     }
     const left = Math.max(0, GOOD_FRAMES - goodFrames);
-    setStatus(left > 0 ? "Добре. Задръж... (" + left + ")" : "Добре — можеш да заснемеш.", "good");
+    setStatus(left > 0 ? "Ð”Ð¾Ð±Ñ€Ðµ. Ð—Ð°Ð´Ñ€ÑŠÐ¶... (" + left + ")" : "Ð”Ð¾Ð±Ñ€Ðµ â€” Ð¼Ð¾Ð¶ÐµÑˆ Ð´Ð° Ð·Ð°ÑÐ½ÐµÐ¼ÐµÑˆ.", "good");
   }
 
   function stopAndUpload(dataUrl, filename) {
@@ -211,7 +211,7 @@
     busy = true;
     if (snapBtn) snapBtn.disabled = true;
     if (startBtn) startBtn.disabled = true;
-    setStatus("Качване и OCR...", "");
+    setStatus("ÐšÐ°Ñ‡Ð²Ð°Ð½Ðµ Ð¸ OCR...", "");
     if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
     if (timer) { clearInterval(timer); timer = null; }
     const b64 = String(dataUrl).split(",")[1];
@@ -222,11 +222,11 @@
     }).then((r) => r.json().then((j) => ({ ok: r.ok, j })))
       .then(({ ok, j }) => {
         if (ok && j.id) { location.href = "/documents/" + j.id; return; }
-        throw new Error(j.error || "Грешка при качване");
+        throw new Error(j.error || "Ð“Ñ€ÐµÑˆÐºÐ° Ð¿Ñ€Ð¸ ÐºÐ°Ñ‡Ð²Ð°Ð½Ðµ");
       })
       .catch((e) => {
         busy = false;
-        setStatus("Грешка: " + e.message + ". Опитай отново.", "bad");
+        setStatus("Ð“Ñ€ÐµÑˆÐºÐ°: " + e.message + ". ÐžÐ¿Ð¸Ñ‚Ð°Ð¹ Ð¾Ñ‚Ð½Ð¾Ð²Ð¾.", "bad");
         if (snapBtn) snapBtn.disabled = false;
         if (startBtn) startBtn.disabled = false;
       });
@@ -261,5 +261,6 @@
   document.addEventListener("visibilitychange", () => {
     if (document.hidden && stream) stopCamera();
   });
-  setStatus("Камерата е спряна. Натисни „Стартирай камерата“.", "");
+  setStatus("ÐšÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð° Ðµ ÑÐ¿Ñ€ÑÐ½Ð°. ÐÐ°Ñ‚Ð¸ÑÐ½Ð¸ â€žÐ¡Ñ‚Ð°Ñ€Ñ‚Ð¸Ñ€Ð°Ð¹ ÐºÐ°Ð¼ÐµÑ€Ð°Ñ‚Ð°â€œ.", "");
 })();
+
