@@ -1,19 +1,25 @@
-# GitHub — как да качиш този проект
+# GitHub
 
-Локалното repo вече е създадено и има commit. За да го качиш в твоя GitHub:
+Repo: **https://github.com/Natali-Atanasova/medical-project**
 
-1. Отвори <https://github.com/new>, създай **празно** repository (без README, без .gitignore).
-2. Копирай HTTPS адреса, напр. `https://github.com/Natali-Atanasova/medical-project.git`.
-3. В `Medical Project`:
+Локалното repo е свързано с `origin`; клонът `main` е качен.
 
 ```
-git remote add origin https://github.com/<твоя-потребител>/<repo>.git
-git branch -M main
-git push -u origin main
+git status
+git log --oneline -3
+git remote -v
 ```
 
-При `push` Git Credential Manager ще отвори прозорец за вход в GitHub (или поискай Personal Access Token с `repo` права).
-**Не ми пращай парола/токен в чата.** Ако добавиш `origin` и си се удостоверил на тази машина, мога да пусна `git push` вместо теб.
+## Следващи промени
+
+```
+git add -A
+git commit -m "описание"
+git push
+```
+
+Git Credential Manager е настроен на тази машина; при нужда ще поиска вход в GitHub.
+**Не ми пращай парола/токен в чата.**
 
 ## Какво НЕ влиза в repo
 
@@ -21,8 +27,15 @@ git push -u origin main
 
 - `data/real_documents/` — истински здравни данни;
 - `data/real_photos/` — снимки/тестове (големи);
-- `data/synthetic/` — генерираният набор (регенерира се; ~2.3 GB);
+- `data/synthetic/` — генерираният набор (~2.3 GB; регенерира се);
 - `archive/`, `models/`, `tessdata/`, `tools/PaddleOCR/`, `.venv-*/`, `output/`;
 - `app/app.db`, `app/.hmac_key`, `app/storage/` — локална база/ключ/качени снимки.
 
-Това е нарочно: repo-то съдържа кода, документацията, приложението, тестовете и отчетите, не личните/големите данни.
+Repo-то съдържа кода, документацията, приложението, тестовете и отчетите — не личните/големите данни.
+
+## Важно за „hosting“
+
+GitHub Pages е само за статични файлове. Това приложение е Python сървър + OCR + SQLite, така че
+**не може да работи на GitHub Pages**. Кодът е hosted в GitHub; работещото приложение е локално
+(`http://127.0.0.1:8765`). За публичен demo трябва Render/Railway/Fly.io/VPS + Docker, HTTPS и
+само синтетични данни; с истински здравни данни — не публично.
