@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv-*/
+.qodo/
+
+# Локални инструменти / тежести
+tools/PaddleOCR/
+output/
+archive/
+models/
+tessdata/
+
+# Приложение: база, ключ, качени снимки, временни тестове
+app/app.db
+app/app.db-*
+app/.hmac_key
+app/storage/
+app/_cookies.txt
+app/_admin.txt
+app/_search*.html
+app/_dash.html
+app/_cap.html
+app/_upload*.json
+
+# Истински здравни данни — НЕ в git/облак
+data/real_documents/
+data/real_photos/
+
+# Големи генерирани данни (регенерират се от генератора)
+data/synthetic/
+data/print_set/*.pdf
+
+# Резултати: пазим отчетите, не двоичните модели/снимки
+results/**/*.joblib
+results/**/*.npz
+results/aug_preview/
+results/samples_v1/

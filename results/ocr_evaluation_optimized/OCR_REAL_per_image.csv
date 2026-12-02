@@ -1,0 +1,295 @@
+﻿engine,condition,file,cer,word_recall,egn,sheet,uin,full
+Tesseract (bul),dnevna,dnevna/dnevna_p50.jpg,0.17621899059024806,0.8888888888888888,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p49.jpg,0.24853801169590642,0.8020833333333334,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p48.jpg,0.2999016715830875,0.7083333333333334,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p47.jpg,0.18923766816143497,0.9029126213592233,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p46.jpg,0.24006622516556292,0.7884615384615384,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p45.jpg,0.052901023890784986,0.970873786407767,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p44.jpg,0.05653710247349823,0.898989898989899,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p43.jpg,0.19624413145539907,0.8842105263157894,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p42.jpg,0.04046242774566474,0.9489795918367347,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p41.jpg,0.23137598597721298,0.92,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p40.jpg,0.03385178408051235,0.9591836734693877,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p39.jpg,0.11275720164609053,0.9252336448598131,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p38.jpg,0.5352250489236791,0.6947368421052632,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p37.jpg,0.6209213051823417,0.3617021276595745,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p36.jpg,0.3960159362549801,0.5966386554621849,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p35.jpg,0.5100840336134453,0.5514018691588785,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p34.jpg,0.3456221198156682,0.7373737373737373,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p33.jpg,0.3076923076923077,0.6470588235294118,False,True,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p32.jpg,0.2881773399014778,0.8899082568807339,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p31.jpg,0.16488413547237077,0.8469387755102041,False,True,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p30.jpg,0.4057971014492754,0.6422018348623854,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p29.jpg,0.4749034749034749,0.5212765957446809,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p28.jpg,0.4972477064220184,0.6224489795918368,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p27.jpg,0.2906542056074766,0.723404255319149,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p26.jpg,0.6404023470243084,0.5480769230769231,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p25.jpg,0.5574387947269304,0.6122448979591837,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p24.jpg,0.25685557586837293,0.6730769230769231,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p23.jpg,0.4605026929982047,0.65,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p22.jpg,0.6622390891840607,0.3804347826086957,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p21.jpg,0.6868076535750252,0.27472527472527475,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p20.jpg,0.7384916748285995,0.2903225806451613,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p19.jpg,0.6251189343482397,0.3191489361702128,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p18.jpg,0.4359567901234568,0.776,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p17.jpg,0.08941755537325677,0.8909090909090909,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p16.jpg,0.044172932330827065,0.9375,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p15.jpg,0.07298657718120806,0.8761061946902655,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p13.jpg,0.25939505041246563,0.7010309278350515,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p14.jpg,0.583710407239819,0.3627450980392157,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p12.jpg,0.10062240663900415,0.9318181818181818,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p10.jpg,0.25311203319502074,0.8317757009345794,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p11.jpg,0.040501446480231434,0.956989247311828,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p09.jpg,0.24710080285459413,0.8,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p08.jpg,0.15577078288942695,0.8290598290598291,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p07.jpg,0.631578947368421,0.3723404255319149,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p06.jpg,0.05063291139240506,0.95,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p05.jpg,0.13025210084033614,0.9029126213592233,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p04.jpg,0.21379980563654033,0.9148936170212766,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p03.jpg,0.1691240242844753,0.9357798165137615,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p02.jpg,0.10371075166508087,0.9263157894736842,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p01.jpg,0.06805293005671077,0.8947368421052632,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p01.jpg,0.1956521739130435,0.9157894736842105,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p02.jpg,0.05518553758325404,0.9263157894736842,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p03.jpg,0.18386816999132696,0.926605504587156,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p04.jpg,0.07094266277939747,0.9361702127659575,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p05.jpg,0.21428571428571427,0.8932038834951457,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p06.jpg,0.09731012658227849,0.85,True,True,False,True
+Tesseract (bul),lampa,lampa/lampa_p07.jpg,0.16650717703349283,0.925531914893617,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p08.jpg,0.08797417271993543,0.9316239316239316,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p09.jpg,0.032114183764495985,0.968421052631579,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p10.jpg,0.058091286307053944,0.9532710280373832,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p12.jpg,0.0995850622406639,0.9204545454545454,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p13.jpg,0.06507791017415215,0.9072164948453608,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p14.jpg,0.4289592760180995,0.7156862745098039,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p15.jpg,0.3615771812080537,0.7256637168141593,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p16.jpg,0.20112781954887218,0.9166666666666666,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p18.jpg,0.5679012345679012,0.616,True,True,False,True
+Tesseract (bul),lampa,lampa/lampa_p19.jpg,0.3520456707897241,0.776595744680851,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p20.jpg,0.2948090107737512,0.8172043010752689,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p21.jpg,0.5206445115810675,0.38461538461538464,False,True,False,False
+Tesseract (bul),lampa,lampa/lampa_p22.jpg,0.3681214421252372,0.7391304347826086,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p23.jpg,0.5646319569120287,0.38,True,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p24.jpg,0.47623400365630714,0.5192307692307693,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p25.jpg,0.1911487758945386,0.7857142857142857,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p26.jpg,0.5884325230511316,0.375,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p26_b.jpg,0.08717518860016764,0.9423076923076923,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p27.jpg,0.4177570093457944,0.9148936170212766,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p28.jpg,0.12568807339449542,0.9285714285714286,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p29.jpg,0.0472972972972973,0.925531914893617,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p30.jpg,0.15942028985507245,0.9541284403669725,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p31.jpg,0.3600713012477718,0.35714285714285715,False,True,False,False
+Tesseract (bul),lampa,lampa/lampa_p32.jpg,0.03366174055829228,0.9541284403669725,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p33.jpg,0.17227564102564102,0.9495798319327731,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p34.jpg,0.15668202764976957,0.898989898989899,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p35.jpg,0.13529411764705881,0.9252336448598131,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p36.jpg,0.03346613545816733,0.9495798319327731,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p37.jpg,0.029750479846449136,0.9574468085106383,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p39.jpg,0.8320987654320988,0.2897196261682243,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p40.jpg,0.6312900274473925,0.32653061224489793,False,False,True,False
+Tesseract (bul),lampa,lampa/lampa_p41.jpg,0.6362839614373357,0.42,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p42.jpg,0.049132947976878616,0.9489795918367347,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p43.jpg,0.48732394366197185,0.3157894736842105,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p44.jpg,0.44876325088339225,0.5757575757575758,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p45.jpg,0.48890784982935154,0.6796116504854369,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p47.jpg,0.3452914798206278,0.8543689320388349,True,False,True,False
+Tesseract (bul),lampa,lampa/lampa_p50.jpg,0.20786997433704021,0.7777777777777778,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p11.jpg,0.16200578592092574,0.9139784946236559,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p09.jpg,0.5450490633363069,0.5473684210526316,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p09_b.jpg,0.060660124888492414,0.9473684210526315,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p08.jpg,0.48184019370460046,0.7435897435897436,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p07.jpg,0.21052631578947367,0.8829787234042553,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p06.jpg,0.11867088607594936,0.9083333333333333,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p05.jpg,0.6403361344537815,0.5242718446601942,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p04.jpg,0.3498542274052478,0.8191489361702128,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p28.jpg,0.08807339449541285,0.9183673469387755,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p45.jpg,0.2627986348122867,0.883495145631068,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p46.jpg,0.14817880794701987,0.875,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p47.jpg,0.08878923766816144,0.8932038834951457,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p48.jpg,0.25467059980334317,0.9270833333333334,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p49.jpg,0.0769980506822612,0.9270833333333334,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p50.jpg,0.06757912745936698,0.9259259259259259,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p02.jpg,0.22645099904852523,0.8105263157894737,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p36.jpg,0.043824701195219126,0.9495798319327731,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p26.jpg,0.3193629505448449,0.9134615384615384,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p37.jpg,0.31285988483685223,0.7446808510638298,False,True,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p38.jpg,0.337573385518591,0.8105263157894737,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p39.jpg,0.6995884773662552,0.4485981308411215,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p03.jpg,0.3590633130962706,0.8348623853211009,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p11.jpg,0.2729026036644166,0.8279569892473119,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p01.jpg,0.1956521739130435,0.9157894736842105,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p20.jpg,0.2654260528893242,0.7956989247311828,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p21.jpg,0.446122860020141,0.5054945054945055,True,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p22.jpg,0.04743833017077799,0.9347826086956522,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p14.jpg,0.6208144796380091,0.35294117647058826,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p13.jpg,0.3712190650779102,0.6185567010309279,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p43.jpg,0.3126760563380282,0.8736842105263158,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p42.jpg,0.4797687861271676,0.6530612244897959,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p10.jpg,0.2,0.9439252336448598,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p12.jpg,1.245850622406639,0.36363636363636365,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p44.jpg,0.24558303886925795,0.8888888888888888,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p25.jpg,0.1854990583804143,0.8877551020408163,True,True,False,True
+Tesseract (bul),namachkani,namachkani/namachkani_p15.jpg,0.1325503355704698,0.9292035398230089,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p32.jpg,0.7528735632183908,0.23853211009174313,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p33.jpg,0.10416666666666667,0.907563025210084,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p34.jpg,0.20368663594470046,0.797979797979798,True,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p35.jpg,0.10504201680672269,0.8878504672897196,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p31.jpg,0.339572192513369,0.5918367346938775,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p18.jpg,0.6049382716049383,0.432,False,True,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p19.jpg,0.5556612749762131,0.7340425531914894,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p16.jpg,0.35902255639097747,0.6979166666666666,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p17.jpg,0.36833470057424117,0.8545454545454545,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p41.jpg,0.31901840490797545,0.86,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p24.jpg,0.5612431444241316,0.6923076923076923,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p27.jpg,0.44205607476635517,0.6595744680851063,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p23.jpg,0.5825852782764811,0.83,True,True,False,True
+Tesseract (bul),namachkani,namachkani/namachkani_p40.jpg,0.34766697163769444,0.6632653061224489,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p29.jpg,0.6911196911196911,0.26595744680851063,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p30.jpg,0.35185185185185186,0.7339449541284404,True,False,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p50.jpg,0.24123182207014543,0.6759259259259259,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p49.jpg,0.07309941520467836,0.90625,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p48.jpg,0.13569321533923304,0.90625,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p47.jpg,0.3309417040358744,0.6504854368932039,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p46.jpg,0.21357615894039736,0.8076923076923077,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p45.jpg,0.10580204778156997,0.941747572815534,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p44.jpg,0.06625441696113074,0.9494949494949495,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p43.jpg,0.10422535211267606,0.9157894736842105,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p42.jpg,0.1676300578034682,0.7959183673469388,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p41.jpg,0.11831726555652936,0.86,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p40.jpg,0.09515096065873742,0.9183673469387755,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p39.jpg,0.10617283950617284,0.8598130841121495,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p38.jpg,0.09784735812133072,0.9368421052631579,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p37.jpg,0.04990403071017274,0.9787234042553191,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p36.jpg,0.036653386454183264,0.9831932773109243,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p35.jpg,0.126890756302521,0.8411214953271028,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p34.jpg,0.07373271889400922,0.9292929292929293,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p33.jpg,0.10096153846153846,0.9831932773109243,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p32.jpg,0.09770114942528736,0.8899082568807339,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p31.jpg,0.0392156862745098,0.9693877551020408,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p30.jpg,0.10466988727858294,0.944954128440367,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p29.jpg,0.21621621621621623,0.723404255319149,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p28.jpg,0.04128440366972477,0.9795918367346939,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p27.jpg,0.07383177570093458,0.9787234042553191,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p26.jpg,0.07208717518860017,0.9230769230769231,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p25.jpg,0.1647834274952919,0.9693877551020408,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p24.jpg,0.027422303473491772,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p23.jpg,0.05116696588868941,0.98,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p22.jpg,0.03415559772296015,0.9782608695652174,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p21.jpg,0.08459214501510574,0.978021978021978,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p20.jpg,0.04897159647404505,0.989247311827957,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p19.jpg,0.07421503330161751,0.9787234042553191,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p18.jpg,0.19598765432098766,0.776,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p17.jpg,0.1435602953240361,0.8818181818181818,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p16.jpg,0.1137218045112782,0.9375,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p15.jpg,0.08976510067114093,0.9380530973451328,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p13.jpg,0.05774518790100825,0.979381443298969,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p14.jpg,0.012669683257918552,0.9803921568627451,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p12.jpg,0.21058091286307054,0.8636363636363636,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p10.jpg,0.05394190871369295,1.0,True,True,False,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p11.jpg,0.1880424300867888,0.7311827956989247,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p09.jpg,0.11239964317573595,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p08.jpg,0.09200968523002422,0.9230769230769231,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p07.jpg,0.08708133971291866,0.9787234042553191,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p06.jpg,0.0625,0.9916666666666667,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p05.jpg,0.06554621848739496,0.9902912621359223,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p04.jpg,0.05830903790087463,0.9893617021276596,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p03.jpg,0.1326973113616652,0.8899082568807339,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p02.jpg,0.021883920076117985,0.9789473684210527,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),dnevna,dnevna/dnevna_p01.jpg,0.05954631379962193,0.9894736842105263,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p01.jpg,0.06427221172022685,0.968421052631579,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p02.jpg,0.010466222645099905,0.968421052631579,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p03.jpg,0.03816131830008673,0.9908256880733946,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p04.jpg,0.05442176870748299,0.9893617021276596,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p05.jpg,0.16050420168067228,0.883495145631068,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p06.jpg,0.11313291139240507,0.925,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p07.jpg,0.2966507177033493,0.7021276595744681,True,True,False,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p08.jpg,0.0847457627118644,0.9316239316239316,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p09.jpg,0.04460303300624442,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p10.jpg,0.04564315352697095,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p12.jpg,0.08195020746887967,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p13.jpg,0.05224564619615032,0.9587628865979382,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p14.jpg,0.22895927601809954,0.9117647058823529,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p15.jpg,0.08557046979865772,0.9380530973451328,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p16.jpg,0.10526315789473684,0.9375,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p18.jpg,0.6628086419753086,0.312,False,False,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p19.jpg,0.2340627973358706,0.8404255319148937,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p20.jpg,0.3907933398628795,0.6021505376344086,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p21.jpg,0.3293051359516616,0.6703296703296703,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p22.jpg,0.3747628083491461,0.5869565217391305,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p23.jpg,0.40394973070017953,0.56,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p24.jpg,0.3436928702010969,0.6442307692307693,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p25.jpg,0.2457627118644068,0.7244897959183674,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p26.jpg,0.2808046940486169,0.6153846153846154,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p26_b.jpg,0.025146689019279127,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p27.jpg,0.08598130841121496,0.9468085106382979,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p28.jpg,0.1018348623853211,0.9183673469387755,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p29.jpg,0.0859073359073359,0.9148936170212766,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p30.jpg,0.06038647342995169,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p31.jpg,0.06060606060606061,0.9693877551020408,True,True,False,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p32.jpg,0.04433497536945813,0.9724770642201835,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p33.jpg,0.04246794871794872,0.9915966386554622,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p34.jpg,0.05898617511520737,0.9191919191919192,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p35.jpg,0.025210084033613446,0.9719626168224299,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p36.jpg,0.022310756972111555,0.9915966386554622,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p37.jpg,0.044145873320537425,0.9787234042553191,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p39.jpg,0.1925925925925926,0.7383177570093458,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p40.jpg,0.20677035681610248,0.7551020408163265,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p41.jpg,0.04294478527607362,0.98,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p42.jpg,0.030828516377649325,0.9897959183673469,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p43.jpg,0.061971830985915494,0.968421052631579,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p44.jpg,0.13780918727915195,0.9393939393939394,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p45.jpg,0.042662116040955635,0.9902912621359223,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p47.jpg,0.14439461883408072,0.9223300970873787,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p50.jpg,0.08212147134302823,0.9351851851851852,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),lampa,lampa/lampa_p11.jpg,0.13404050144648022,0.8387096774193549,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p09.jpg,0.1016949152542373,0.968421052631579,True,False,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p09_b.jpg,0.0008920606601248885,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p08.jpg,0.2857142857142857,0.7692307692307693,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p07.jpg,0.028708133971291867,0.9893617021276596,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p06.jpg,0.07041139240506329,0.9916666666666667,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p05.jpg,0.1588235294117647,0.9029126213592233,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p04.jpg,0.2575315840621963,0.9468085106382979,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p28.jpg,0.14311926605504588,0.9387755102040817,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p45.jpg,0.10068259385665529,0.941747572815534,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p46.jpg,0.10678807947019868,0.9134615384615384,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p47.jpg,0.1273542600896861,0.9029126213592233,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p48.jpg,0.0471976401179941,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p49.jpg,0.005847953216374269,0.9895833333333334,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p50.jpg,0.003421727972626176,0.9814814814814815,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p02.jpg,0.1636536631779258,0.8842105263157894,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p36.jpg,0.1609561752988048,0.8319327731092437,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p26.jpg,0.024308466051969825,0.9903846153846154,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p37.jpg,0.15547024952015356,0.9361702127659575,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p38.jpg,0.33170254403131116,0.8736842105263158,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p39.jpg,0.17530864197530865,0.9439252336448598,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p03.jpg,0.05203816131830009,0.9908256880733946,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p11.jpg,0.2536162005785921,0.6989247311827957,True,True,False,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p01.jpg,0.18525519848771266,0.8,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p20.jpg,0.39471106758080315,0.6559139784946236,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p21.jpg,0.07653575025176233,0.945054945054945,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p22.jpg,0.12618595825426945,0.8043478260869565,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p14.jpg,0.09230769230769231,0.9019607843137255,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p13.jpg,0.10449129239230064,0.9381443298969072,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p43.jpg,0.3267605633802817,0.7368421052631579,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p42.jpg,0.09441233140655106,0.9081632653061225,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p10.jpg,0.044813278008298756,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p12.jpg,0.20850622406639005,0.8181818181818182,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p44.jpg,0.3321554770318021,0.6363636363636364,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p25.jpg,0.1977401129943503,0.8367346938775511,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p15.jpg,0.057885906040268456,0.9911504424778761,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p32.jpg,0.10591133004926108,0.8899082568807339,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p33.jpg,0.20432692307692307,0.865546218487395,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p34.jpg,0.0792626728110599,0.9696969696969697,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p35.jpg,0.12941176470588237,0.9439252336448598,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p31.jpg,0.13368983957219252,0.8877551020408163,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p18.jpg,0.42746913580246915,0.552,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p19.jpg,0.4490960989533777,0.7127659574468085,False,True,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p16.jpg,0.29887218045112784,0.65625,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p17.jpg,0.3896636587366694,0.5454545454545454,False,True,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p41.jpg,0.3619631901840491,0.93,True,True,False,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p24.jpg,0.27696526508226693,1.0,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p27.jpg,0.18037383177570093,0.8723404255319149,True,False,True,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p23.jpg,0.2791741472172352,0.74,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p40.jpg,0.23055809698078683,0.8163265306122449,False,False,False,False
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p29.jpg,0.22104247104247104,0.851063829787234,True,True,True,True
+ocr_pipeline + ДООБУЧЕН четец (наш модел),namachkani,namachkani/namachkani_p30.jpg,0.2463768115942029,0.8073394495412844,False,True,False,False

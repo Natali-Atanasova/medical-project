@@ -1,0 +1,589 @@
+﻿engine,condition,file,cer,word_recall,egn,sheet,uin,full
+Tesseract (bul),dnevna,dnevna/dnevna_p50.jpg,0.17621899059024806,0.8888888888888888,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p49.jpg,0.24853801169590642,0.8020833333333334,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p48.jpg,0.2999016715830875,0.7083333333333334,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p47.jpg,0.18923766816143497,0.9029126213592233,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p46.jpg,0.24006622516556292,0.7884615384615384,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p45.jpg,0.052901023890784986,0.970873786407767,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p44.jpg,0.05653710247349823,0.898989898989899,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p43.jpg,0.19624413145539907,0.8842105263157894,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p42.jpg,0.04046242774566474,0.9489795918367347,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p41.jpg,0.23137598597721298,0.92,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p40.jpg,0.03385178408051235,0.9591836734693877,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p39.jpg,0.11275720164609053,0.9252336448598131,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p38.jpg,0.5352250489236791,0.6947368421052632,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p37.jpg,0.6209213051823417,0.3617021276595745,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p36.jpg,0.3960159362549801,0.5966386554621849,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p35.jpg,0.5100840336134453,0.5514018691588785,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p34.jpg,0.3456221198156682,0.7373737373737373,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p33.jpg,0.3076923076923077,0.6470588235294118,False,True,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p32.jpg,0.2881773399014778,0.8899082568807339,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p31.jpg,0.16488413547237077,0.8469387755102041,False,True,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p30.jpg,0.4057971014492754,0.6422018348623854,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p29.jpg,0.4749034749034749,0.5212765957446809,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p28.jpg,0.4972477064220184,0.6224489795918368,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p27.jpg,0.2906542056074766,0.723404255319149,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p26.jpg,0.6404023470243084,0.5480769230769231,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p25.jpg,0.5574387947269304,0.6122448979591837,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p24.jpg,0.25685557586837293,0.6730769230769231,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p23.jpg,0.4605026929982047,0.65,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p22.jpg,0.6622390891840607,0.3804347826086957,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p21.jpg,0.6868076535750252,0.27472527472527475,False,False,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p20.jpg,0.7384916748285995,0.2903225806451613,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p19.jpg,0.6251189343482397,0.3191489361702128,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p18.jpg,0.4359567901234568,0.776,False,True,True,False
+Tesseract (bul),dnevna,dnevna/dnevna_p17.jpg,0.08941755537325677,0.8909090909090909,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p16.jpg,0.044172932330827065,0.9375,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p15.jpg,0.07298657718120806,0.8761061946902655,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p13.jpg,0.25939505041246563,0.7010309278350515,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p14.jpg,0.583710407239819,0.3627450980392157,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p12.jpg,0.10062240663900415,0.9318181818181818,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p10.jpg,0.25311203319502074,0.8317757009345794,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p11.jpg,0.040501446480231434,0.956989247311828,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p09.jpg,0.24710080285459413,0.8,True,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p08.jpg,0.15577078288942695,0.8290598290598291,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p07.jpg,0.631578947368421,0.3723404255319149,False,False,False,False
+Tesseract (bul),dnevna,dnevna/dnevna_p06.jpg,0.05063291139240506,0.95,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p05.jpg,0.13025210084033614,0.9029126213592233,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p04.jpg,0.21379980563654033,0.9148936170212766,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p03.jpg,0.1691240242844753,0.9357798165137615,True,True,False,True
+Tesseract (bul),dnevna,dnevna/dnevna_p02.jpg,0.10371075166508087,0.9263157894736842,True,True,True,True
+Tesseract (bul),dnevna,dnevna/dnevna_p01.jpg,0.06805293005671077,0.8947368421052632,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p01.jpg,0.1956521739130435,0.9157894736842105,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p02.jpg,0.05518553758325404,0.9263157894736842,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p03.jpg,0.18386816999132696,0.926605504587156,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p04.jpg,0.07094266277939747,0.9361702127659575,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p05.jpg,0.21428571428571427,0.8932038834951457,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p06.jpg,0.09731012658227849,0.85,True,True,False,True
+Tesseract (bul),lampa,lampa/lampa_p07.jpg,0.16650717703349283,0.925531914893617,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p08.jpg,0.08797417271993543,0.9316239316239316,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p09.jpg,0.032114183764495985,0.968421052631579,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p10.jpg,0.058091286307053944,0.9532710280373832,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p12.jpg,0.0995850622406639,0.9204545454545454,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p13.jpg,0.06507791017415215,0.9072164948453608,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p14.jpg,0.4289592760180995,0.7156862745098039,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p15.jpg,0.3615771812080537,0.7256637168141593,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p16.jpg,0.20112781954887218,0.9166666666666666,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p18.jpg,0.5679012345679012,0.616,True,True,False,True
+Tesseract (bul),lampa,lampa/lampa_p19.jpg,0.3520456707897241,0.776595744680851,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p20.jpg,0.2948090107737512,0.8172043010752689,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p21.jpg,0.5206445115810675,0.38461538461538464,False,True,False,False
+Tesseract (bul),lampa,lampa/lampa_p22.jpg,0.3681214421252372,0.7391304347826086,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p23.jpg,0.5646319569120287,0.38,True,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p24.jpg,0.47623400365630714,0.5192307692307693,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p25.jpg,0.1911487758945386,0.7857142857142857,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p26.jpg,0.5884325230511316,0.375,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p26_b.jpg,0.08717518860016764,0.9423076923076923,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p27.jpg,0.4177570093457944,0.9148936170212766,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p28.jpg,0.12568807339449542,0.9285714285714286,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p29.jpg,0.0472972972972973,0.925531914893617,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p30.jpg,0.15942028985507245,0.9541284403669725,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p31.jpg,0.3600713012477718,0.35714285714285715,False,True,False,False
+Tesseract (bul),lampa,lampa/lampa_p32.jpg,0.03366174055829228,0.9541284403669725,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p33.jpg,0.17227564102564102,0.9495798319327731,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p34.jpg,0.15668202764976957,0.898989898989899,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p35.jpg,0.13529411764705881,0.9252336448598131,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p36.jpg,0.03346613545816733,0.9495798319327731,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p37.jpg,0.029750479846449136,0.9574468085106383,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p39.jpg,0.8320987654320988,0.2897196261682243,False,True,True,False
+Tesseract (bul),lampa,lampa/lampa_p40.jpg,0.6312900274473925,0.32653061224489793,False,False,True,False
+Tesseract (bul),lampa,lampa/lampa_p41.jpg,0.6362839614373357,0.42,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p42.jpg,0.049132947976878616,0.9489795918367347,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p43.jpg,0.48732394366197185,0.3157894736842105,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p44.jpg,0.44876325088339225,0.5757575757575758,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p45.jpg,0.48890784982935154,0.6796116504854369,False,False,False,False
+Tesseract (bul),lampa,lampa/lampa_p47.jpg,0.3452914798206278,0.8543689320388349,True,False,True,False
+Tesseract (bul),lampa,lampa/lampa_p50.jpg,0.20786997433704021,0.7777777777777778,True,True,True,True
+Tesseract (bul),lampa,lampa/lampa_p11.jpg,0.16200578592092574,0.9139784946236559,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p09.jpg,0.5450490633363069,0.5473684210526316,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p09_b.jpg,0.060660124888492414,0.9473684210526315,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p08.jpg,0.48184019370460046,0.7435897435897436,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p07.jpg,0.21052631578947367,0.8829787234042553,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p06.jpg,0.11867088607594936,0.9083333333333333,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p05.jpg,0.6403361344537815,0.5242718446601942,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p04.jpg,0.3498542274052478,0.8191489361702128,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p28.jpg,0.08807339449541285,0.9183673469387755,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p45.jpg,0.2627986348122867,0.883495145631068,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p46.jpg,0.14817880794701987,0.875,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p47.jpg,0.08878923766816144,0.8932038834951457,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p48.jpg,0.25467059980334317,0.9270833333333334,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p49.jpg,0.0769980506822612,0.9270833333333334,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p50.jpg,0.06757912745936698,0.9259259259259259,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p02.jpg,0.22645099904852523,0.8105263157894737,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p36.jpg,0.043824701195219126,0.9495798319327731,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p26.jpg,0.3193629505448449,0.9134615384615384,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p37.jpg,0.31285988483685223,0.7446808510638298,False,True,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p38.jpg,0.337573385518591,0.8105263157894737,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p39.jpg,0.6995884773662552,0.4485981308411215,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p03.jpg,0.3590633130962706,0.8348623853211009,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p11.jpg,0.2729026036644166,0.8279569892473119,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p01.jpg,0.1956521739130435,0.9157894736842105,True,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p20.jpg,0.2654260528893242,0.7956989247311828,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p21.jpg,0.446122860020141,0.5054945054945055,True,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p22.jpg,0.04743833017077799,0.9347826086956522,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p14.jpg,0.6208144796380091,0.35294117647058826,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p13.jpg,0.3712190650779102,0.6185567010309279,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p43.jpg,0.3126760563380282,0.8736842105263158,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p42.jpg,0.4797687861271676,0.6530612244897959,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p10.jpg,0.2,0.9439252336448598,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p12.jpg,1.245850622406639,0.36363636363636365,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p44.jpg,0.24558303886925795,0.8888888888888888,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p25.jpg,0.1854990583804143,0.8877551020408163,True,True,False,True
+Tesseract (bul),namachkani,namachkani/namachkani_p15.jpg,0.1325503355704698,0.9292035398230089,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p32.jpg,0.7528735632183908,0.23853211009174313,False,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p33.jpg,0.10416666666666667,0.907563025210084,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p34.jpg,0.20368663594470046,0.797979797979798,True,False,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p35.jpg,0.10504201680672269,0.8878504672897196,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p31.jpg,0.339572192513369,0.5918367346938775,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p18.jpg,0.6049382716049383,0.432,False,True,False,False
+Tesseract (bul),namachkani,namachkani/namachkani_p19.jpg,0.5556612749762131,0.7340425531914894,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p16.jpg,0.35902255639097747,0.6979166666666666,False,True,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p17.jpg,0.36833470057424117,0.8545454545454545,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p41.jpg,0.31901840490797545,0.86,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p24.jpg,0.5612431444241316,0.6923076923076923,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p27.jpg,0.44205607476635517,0.6595744680851063,True,True,True,True
+Tesseract (bul),namachkani,namachkani/namachkani_p23.jpg,0.5825852782764811,0.83,True,True,False,True
+Tesseract (bul),namachkani,namachkani/namachkani_p40.jpg,0.34766697163769444,0.6632653061224489,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p29.jpg,0.6911196911196911,0.26595744680851063,False,False,True,False
+Tesseract (bul),namachkani,namachkani/namachkani_p30.jpg,0.35185185185185186,0.7339449541284404,True,False,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p50.jpg,0.3088109495295124,0.6388888888888888,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p50.jpg,0.2352437981180496,0.6666666666666666,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p49.jpg,0.2953216374269006,0.7604166666666666,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p49.jpg,0.32456140350877194,0.7291666666666666,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p48.jpg,0.29400196656833827,0.7708333333333334,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p48.jpg,0.19862340216322516,0.7916666666666666,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p47.jpg,0.5542600896860986,0.49514563106796117,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p47.jpg,0.4242152466367713,0.5728155339805825,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p46.jpg,0.3716887417218543,0.6826923076923077,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p46.jpg,0.20198675496688742,0.8173076923076923,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p45.jpg,0.13651877133105803,0.8737864077669902,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p45.jpg,0.10580204778156997,0.8543689320388349,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p44.jpg,0.04858657243816254,0.9090909090909091,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p44.jpg,0.05035335689045936,0.9191919191919192,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p43.jpg,0.2460093896713615,0.9157894736842105,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p43.jpg,0.18967136150234742,0.8842105263157894,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p42.jpg,0.3092485549132948,0.6836734693877551,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p42.jpg,0.23410404624277456,0.7551020408163265,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p41.jpg,0.24802804557405783,0.87,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p41.jpg,0.058720420683610865,0.96,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p40.jpg,0.2140896614821592,0.826530612244898,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p40.jpg,0.2131747483989021,0.8367346938775511,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p39.jpg,0.14320987654320988,0.8411214953271028,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p39.jpg,0.14320987654320988,0.8411214953271028,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p38.jpg,0.15851272015655576,0.9052631578947369,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p38.jpg,0.18199608610567514,0.8736842105263158,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p37.jpg,0.6247600767754319,0.9468085106382979,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p37.jpg,0.06238003838771593,0.9680851063829787,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p36.jpg,0.32350597609561754,0.9495798319327731,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p36.jpg,0.04462151394422311,0.9411764705882353,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p35.jpg,0.2,0.7757009345794392,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p35.jpg,0.14285714285714285,0.8504672897196262,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p34.jpg,0.5834101382488479,0.9595959595959596,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p34.jpg,0.08294930875576037,0.898989898989899,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p33.jpg,0.05689102564102564,0.9663865546218487,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p33.jpg,0.05048076923076923,0.9747899159663865,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p32.jpg,0.6174055829228243,0.981651376146789,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p32.jpg,0.046798029556650245,0.963302752293578,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p31.jpg,0.25133689839572193,0.9591836734693877,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p31.jpg,0.049019607843137254,0.9693877551020408,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p30.jpg,0.1972624798711755,0.7706422018348624,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p30.jpg,0.19887278582930756,0.7889908256880734,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p29.jpg,0.22586872586872586,0.7659574468085106,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p29.jpg,0.22297297297297297,0.7659574468085106,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p28.jpg,0.28807339449541286,0.8367346938775511,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p28.jpg,0.04862385321100918,0.9591836734693877,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p27.jpg,0.14205607476635515,0.9468085106382979,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p27.jpg,0.06074766355140187,0.9680851063829787,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p26.jpg,0.03604358759430008,0.9711538461538461,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p26.jpg,0.040234702430846606,0.9711538461538461,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p25.jpg,0.15725047080979285,0.8877551020408163,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p25.jpg,0.2984934086629002,0.9591836734693877,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p24.jpg,0.04753199268738574,0.9326923076923077,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p24.jpg,0.04753199268738574,0.9519230769230769,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p23.jpg,0.29443447037701975,0.95,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p23.jpg,0.06193895870736086,0.96,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p22.jpg,0.05218216318785579,0.9239130434782609,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p22.jpg,0.036053130929791274,0.9347826086956522,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p21.jpg,0.1228600201409869,0.8681318681318682,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p21.jpg,0.07250755287009064,0.945054945054945,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p20.jpg,0.04407443682664055,0.989247311827957,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p20.jpg,0.04211557296767875,0.989247311827957,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p19.jpg,0.08848715509039011,0.9361702127659575,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p19.jpg,0.09039010466222645,0.9468085106382979,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p18.jpg,0.2816358024691358,0.664,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p18.jpg,0.2191358024691358,0.712,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p17.jpg,0.1616078753076292,0.8,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p17.jpg,0.1657095980311731,0.8363636363636363,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p16.jpg,0.09492481203007519,0.9270833333333334,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p16.jpg,0.06766917293233082,0.9479166666666666,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p15.jpg,0.17869127516778524,0.8407079646017699,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p15.jpg,0.10151006711409397,0.9380530973451328,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p13.jpg,0.03941338221814849,0.9587628865979382,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p13.jpg,0.09715857011915674,0.8865979381443299,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p14.jpg,0.4832579185520362,0.9215686274509803,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p14.jpg,0.03891402714932127,0.9411764705882353,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p12.jpg,0.3049792531120332,0.7272727272727273,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p12.jpg,0.2987551867219917,0.7386363636363636,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p10.jpg,0.1991701244813278,0.8785046728971962,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p10.jpg,0.1966804979253112,0.9065420560747663,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p11.jpg,0.2063645130183221,0.7956989247311828,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p11.jpg,0.24108003857280616,0.7634408602150538,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p09.jpg,0.1801962533452275,0.9368421052631579,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p09.jpg,0.13648528099910795,0.9789473684210527,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p08.jpg,0.129136400322841,0.8974358974358975,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p08.jpg,0.11218724778046812,0.9145299145299145,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p07.jpg,0.4631578947368421,0.9042553191489362,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p07.jpg,0.11196172248803828,0.9361702127659575,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p06.jpg,0.10996835443037975,0.8916666666666667,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p06.jpg,0.10996835443037975,0.9,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p05.jpg,0.07226890756302522,0.9805825242718447,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p05.jpg,0.073109243697479,0.9805825242718447,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p04.jpg,0.07968901846452867,0.925531914893617,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p04.jpg,0.0826044703595724,0.925531914893617,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p03.jpg,0.08933217692974849,0.944954128440367,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p03.jpg,0.17259323503902863,0.8532110091743119,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p02.jpg,0.11322549952426261,0.9157894736842105,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p02.jpg,0.09324452901998097,0.8736842105263158,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",dnevna,dnevna/dnevna_p01.jpg,0.07372400756143667,0.9368421052631579,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),dnevna,dnevna/dnevna_p01.jpg,0.07277882797731569,0.9578947368421052,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p01.jpg,0.2448015122873346,0.9263157894736842,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p01.jpg,0.07939508506616257,0.9368421052631579,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p02.jpg,0.022835394862036156,0.9578947368421052,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p02.jpg,0.024738344433872503,0.9368421052631579,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p03.jpg,0.17259323503902863,0.8807339449541285,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p03.jpg,0.058109280138768434,0.9541284403669725,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p04.jpg,0.1554907677356657,0.8404255319148937,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p04.jpg,0.08163265306122448,0.9361702127659575,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p05.jpg,0.07478991596638655,0.9611650485436893,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p05.jpg,0.12352941176470589,0.912621359223301,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p06.jpg,0.07515822784810126,0.85,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p06.jpg,0.20569620253164558,0.7583333333333333,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p07.jpg,0.29952153110047847,0.8829787234042553,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p07.jpg,0.20095693779904306,0.8191489361702128,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p08.jpg,0.14124293785310735,0.8803418803418803,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p08.jpg,0.053268765133171914,0.9829059829059829,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p09.jpg,0.045495093666369314,0.9789473684210527,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p09.jpg,0.04817127564674398,0.968421052631579,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p10.jpg,0.06224066390041494,0.9532710280373832,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p10.jpg,0.06307053941908713,0.9813084112149533,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p12.jpg,0.15767634854771784,0.9545454545454546,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p12.jpg,0.0912863070539419,0.9772727272727273,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p13.jpg,0.3620531622364803,0.8969072164948454,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p13.jpg,0.05957836846929423,0.9690721649484536,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p14.jpg,0.26063348416289595,0.8823529411764706,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p14.jpg,0.18461538461538463,0.9411764705882353,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p15.jpg,0.19211409395973153,0.911504424778761,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p15.jpg,0.10486577181208054,0.9292035398230089,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p16.jpg,0.3308270676691729,0.8541666666666666,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p16.jpg,0.12406015037593984,0.8854166666666666,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p18.jpg,0.6296296296296297,0.344,False,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p18.jpg,0.5655864197530864,0.456,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p19.jpg,0.263558515699334,0.723404255319149,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p19.jpg,0.22930542340627974,0.7340425531914894,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p20.jpg,0.4338883447600392,0.5053763440860215,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p20.jpg,0.4309500489715965,0.5268817204301075,False,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p21.jpg,0.34541792547834843,0.5824175824175825,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p21.jpg,0.3363544813695871,0.6043956043956044,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p22.jpg,0.38425047438330173,0.5434782608695652,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p22.jpg,0.3984819734345351,0.5652173913043478,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p23.jpg,0.4452423698384201,0.45,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p23.jpg,0.42998204667863554,0.51,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p24.jpg,0.3162705667276051,0.5576923076923077,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p24.jpg,0.3180987202925046,0.5865384615384616,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p25.jpg,0.3041431261770245,0.6938775510204082,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p25.jpg,0.2523540489642185,0.673469387755102,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p26.jpg,0.26236378876781224,0.5865384615384616,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p26.jpg,0.44761106454316846,0.47115384615384615,False,False,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p26_b.jpg,0.16848281642917015,0.8076923076923077,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p26_b.jpg,0.09471919530595138,0.8942307692307693,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p27.jpg,0.11401869158878504,0.9042553191489362,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p27.jpg,0.10841121495327102,0.9148936170212766,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p28.jpg,0.06422018348623854,0.9591836734693877,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p28.jpg,0.12844036697247707,0.8877551020408163,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p29.jpg,0.026061776061776062,0.9361702127659575,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p29.jpg,0.03667953667953668,0.9680851063829787,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p30.jpg,0.07326892109500806,0.944954128440367,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p30.jpg,0.07809983896940419,0.944954128440367,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p31.jpg,0.12834224598930483,0.6326530612244898,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p31.jpg,0.33511586452762926,0.3877551020408163,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p32.jpg,0.04597701149425287,0.9724770642201835,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p32.jpg,0.04926108374384237,0.9724770642201835,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p33.jpg,0.055288461538461536,0.9663865546218487,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p33.jpg,0.05368589743589743,0.9747899159663865,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p34.jpg,0.07649769585253456,0.9595959595959596,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p34.jpg,0.06175115207373272,0.9696969696969697,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p35.jpg,0.03697478991596639,0.9532710280373832,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p35.jpg,0.03361344537815126,0.9719626168224299,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p36.jpg,0.09880478087649402,0.8823529411764706,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p36.jpg,0.08924302788844622,0.8907563025210085,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p37.jpg,0.060460652591170824,0.9574468085106383,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p37.jpg,0.04798464491362764,0.9680851063829787,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p39.jpg,0.562962962962963,0.5700934579439252,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p39.jpg,0.39670781893004115,0.22429906542056074,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p40.jpg,0.5443732845379688,0.9591836734693877,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p40.jpg,0.07319304666056725,0.9081632653061225,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p41.jpg,0.5775635407537248,0.94,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p41.jpg,0.056091148115687994,0.94,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p42.jpg,0.04527938342967245,0.9285714285714286,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p42.jpg,0.04431599229287091,0.9387755102040817,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p43.jpg,0.2563380281690141,0.7157894736842105,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p43.jpg,0.10985915492957747,0.7263157894736842,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p44.jpg,0.47614840989399293,0.9696969696969697,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p44.jpg,0.05742049469964664,0.9191919191919192,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p45.jpg,0.38139931740614336,0.941747572815534,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p45.jpg,0.04948805460750853,0.9514563106796117,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p47.jpg,0.25829596412556055,0.9029126213592233,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p47.jpg,0.14618834080717488,0.883495145631068,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p50.jpg,0.6253207869974337,0.9537037037037037,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p50.jpg,0.09238665526090675,0.9166666666666666,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",lampa,lampa/lampa_p11.jpg,0.2806171648987464,0.967741935483871,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),lampa,lampa/lampa_p11.jpg,0.24300867888138863,0.7096774193548387,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p09.jpg,0.1935771632471008,0.9473684210526315,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p09.jpg,0.11953612845673506,0.9157894736842105,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p09_b.jpg,0.014272970561998216,0.9473684210526315,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p09_b.jpg,0.015165031222123104,0.9789473684210527,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p08.jpg,0.28329297820823246,0.6068376068376068,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p08.jpg,0.324455205811138,0.5982905982905983,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p07.jpg,0.20382775119617225,0.9468085106382979,True,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p07.jpg,0.04401913875598086,0.9787234042553191,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p06.jpg,0.06645569620253164,0.925,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p06.jpg,0.05933544303797468,0.9333333333333333,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p05.jpg,0.4831932773109244,0.912621359223301,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p05.jpg,0.23949579831932774,0.8640776699029126,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p04.jpg,0.2653061224489796,0.9042553191489362,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p04.jpg,0.2585034013605442,0.8829787234042553,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p28.jpg,0.13577981651376148,0.9183673469387755,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p28.jpg,0.13669724770642203,0.9285714285714286,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p45.jpg,0.14505119453924914,0.9902912621359223,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p45.jpg,0.06484641638225255,0.9805825242718447,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p46.jpg,0.30960264900662254,0.7788461538461539,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p46.jpg,0.062086092715231786,0.9807692307692307,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p47.jpg,0.2932735426008969,0.7864077669902912,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p47.jpg,0.14708520179372198,0.9029126213592233,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p48.jpg,0.08947885939036382,0.9479166666666666,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p48.jpg,0.06588003933136677,0.9583333333333334,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p49.jpg,0.3684210526315789,0.8854166666666666,True,True,False,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p49.jpg,0.05360623781676413,0.9583333333333334,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p50.jpg,0.15397775876817793,0.7314814814814815,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p50.jpg,0.029940119760479042,0.8796296296296297,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p02.jpg,0.15509039010466222,0.8315789473684211,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p02.jpg,0.20456707897240722,0.7578947368421053,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p36.jpg,0.1697211155378486,0.773109243697479,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p36.jpg,0.17370517928286852,0.7815126050420168,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p26.jpg,0.06538139145012574,0.9807692307692307,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p26.jpg,0.027661357921207042,0.9903846153846154,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p37.jpg,0.28982725527831094,0.8829787234042553,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p37.jpg,0.1890595009596929,0.8936170212765957,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p38.jpg,0.17416829745596868,0.9052631578947369,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p38.jpg,0.3385518590998043,0.8736842105263158,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p39.jpg,0.25267489711934155,0.8317757009345794,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p39.jpg,0.08559670781893004,0.9252336448598131,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p03.jpg,0.16218560277536861,0.8990825688073395,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p03.jpg,0.15351257588898526,0.963302752293578,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p11.jpg,0.3326904532304725,0.5483870967741935,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p11.jpg,0.32979749276759884,0.5483870967741935,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p01.jpg,0.20793950850661624,0.8526315789473684,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p01.jpg,0.16446124763705103,0.8105263157894737,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p20.jpg,0.465230166503428,0.5483870967741935,False,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p20.jpg,0.435847208619001,0.5483870967741935,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p21.jpg,0.1863041289023162,0.7582417582417582,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p21.jpg,0.1661631419939577,0.7802197802197802,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p22.jpg,0.026565464895635674,0.9239130434782609,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p22.jpg,0.08159392789373814,0.8586956521739131,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p14.jpg,0.05972850678733032,0.9215686274509803,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p14.jpg,0.06968325791855204,0.8823529411764706,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p13.jpg,0.2080659945004583,0.8350515463917526,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p13.jpg,0.1924839596700275,0.845360824742268,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p43.jpg,0.35774647887323946,0.631578947368421,False,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p43.jpg,0.3596244131455399,0.6526315789473685,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p42.jpg,0.20616570327552985,0.7040816326530612,False,False,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p42.jpg,0.20134874759152216,0.7142857142857143,False,False,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p10.jpg,0.056431535269709544,0.9532710280373832,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p10.jpg,0.056431535269709544,0.9813084112149533,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p12.jpg,0.2012448132780083,0.7954545454545454,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p12.jpg,0.24273858921161826,0.8295454545454546,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p44.jpg,0.24823321554770317,0.7070707070707071,True,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p44.jpg,0.23056537102473498,0.7777777777777778,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p25.jpg,0.2184557438794727,0.7448979591836735,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p25.jpg,0.2184557438794727,0.7448979591836735,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p15.jpg,0.06040268456375839,0.9734513274336283,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p15.jpg,0.06795302013422819,0.9823008849557522,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p32.jpg,0.05665024630541872,0.963302752293578,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p32.jpg,0.05829228243021346,0.9724770642201835,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p33.jpg,0.25721153846153844,0.8151260504201681,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p33.jpg,0.13060897435897437,0.9411764705882353,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p34.jpg,0.07465437788018434,0.9393939393939394,True,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p34.jpg,0.05622119815668203,0.9696969696969697,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p35.jpg,0.1453781512605042,0.9158878504672897,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p35.jpg,0.146218487394958,0.9252336448598131,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p31.jpg,0.21122994652406418,0.8469387755102041,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p31.jpg,0.06149732620320856,0.9489795918367347,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p18.jpg,0.48996913580246915,0.432,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p18.jpg,0.44753086419753085,0.456,False,True,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p19.jpg,0.3748810656517602,0.5638297872340425,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p19.jpg,0.44433872502378685,0.6595744680851063,True,False,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p16.jpg,0.412593984962406,0.5416666666666666,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p16.jpg,0.42387218045112784,0.4895833333333333,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p17.jpg,0.37325676784249384,0.4818181818181818,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p17.jpg,0.3831009023789992,0.5363636363636364,False,True,False,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p41.jpg,0.4154250657318142,0.94,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p41.jpg,0.3628396143733567,0.96,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p24.jpg,0.3016453382084095,0.9134615384615384,True,False,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p24.jpg,0.23217550274223034,0.9230769230769231,True,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p27.jpg,0.23551401869158878,0.8829787234042553,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p27.jpg,0.16542056074766356,0.851063829787234,False,False,True,False
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p23.jpg,0.388689407540395,0.84,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p23.jpg,0.3500897666068223,0.62,True,True,True,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p40.jpg,0.20768526989935956,0.8061224489795918,False,True,False,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p40.jpg,0.24519670631290028,0.8061224489795918,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p29.jpg,0.09555984555984556,0.8936170212765957,True,True,True,True
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p29.jpg,0.23455598455598456,0.8936170212765957,True,True,False,True
+"RapidOCR PP-OCRv5 кирилица, подобрени настройки",namachkani,namachkani/namachkani_p30.jpg,0.26006441223832527,0.6880733944954128,False,True,True,False
+ocr_pipeline (завъртане + наклон + линии + колони + квадратчета),namachkani,namachkani/namachkani_p30.jpg,0.22946859903381642,0.7339449541284404,False,True,True,False
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p50.jpg,0.2771599657827203,0.6759259259259259,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p49.jpg,0.3206627680311891,0.71875,False,True,True,False
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p48.jpg,0.10029498525073746,0.8125,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p47.jpg,0.242152466367713,0.7184466019417476,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p46.jpg,0.18625827814569537,0.8076923076923077,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p45.jpg,0.07593856655290103,0.9223300970873787,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p44.jpg,0.0892226148409894,0.8888888888888888,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p43.jpg,0.12582159624413145,0.9157894736842105,False,True,True,False
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p42.jpg,0.29672447013487474,0.7142857142857143,True,True,False,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p41.jpg,0.057843996494303246,0.96,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p40.jpg,0.2131747483989021,0.8367346938775511,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p39.jpg,0.14238683127572016,0.8411214953271028,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p38.jpg,0.11154598825831702,0.9157894736842105,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p37.jpg,0.06813819577735125,0.9574468085106383,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p36.jpg,0.0549800796812749,0.9495798319327731,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p35.jpg,0.14285714285714285,0.8504672897196262,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p34.jpg,0.03317972350230415,0.9595959595959596,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p33.jpg,0.05048076923076923,0.9747899159663865,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p32.jpg,0.041050903119868636,0.963302752293578,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p31.jpg,0.049910873440285206,0.9693877551020408,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p30.jpg,0.19887278582930756,0.7889908256880734,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p29.jpg,0.12355212355212356,0.8936170212765957,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p28.jpg,0.12477064220183487,0.8877551020408163,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p27.jpg,0.06074766355140187,0.9680851063829787,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p26.jpg,0.03604358759430008,0.9711538461538461,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p25.jpg,0.300376647834275,0.9591836734693877,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p24.jpg,0.04570383912248629,0.9519230769230769,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p23.jpg,0.06642728904847396,0.96,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p22.jpg,0.04364326375711575,0.9347826086956522,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p21.jpg,0.08459214501510574,0.9340659340659341,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p20.jpg,0.04211557296767875,0.989247311827957,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p19.jpg,0.1522359657469077,0.8723404255319149,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p18.jpg,0.18595679012345678,0.752,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p17.jpg,0.16406890894175555,0.8454545454545455,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p16.jpg,0.09304511278195489,0.9479166666666666,False,True,True,False
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p15.jpg,0.10067114093959731,0.9380530973451328,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p13.jpg,0.03758020164986251,0.979381443298969,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p14.jpg,0.03619909502262444,0.9411764705882353,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p12.jpg,0.3008298755186722,0.7386363636363636,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p10.jpg,0.1991701244813278,0.9065420560747663,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p11.jpg,0.18129218900675023,0.7956989247311828,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p09.jpg,0.13291703835860838,0.9894736842105263,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p08.jpg,0.1791767554479419,0.905982905982906,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p07.jpg,0.07177033492822966,0.9574468085106383,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p06.jpg,0.0625,0.9416666666666667,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p05.jpg,0.07563025210084033,0.970873786407767,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p04.jpg,0.06705539358600583,0.9361702127659575,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p03.jpg,0.07025151777970512,0.963302752293578,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p02.jpg,0.09324452901998097,0.8842105263157894,True,True,True,True
+ocr_pipeline + сливане на двете четения,dnevna,dnevna/dnevna_p01.jpg,0.07088846880907372,0.9578947368421052,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p01.jpg,0.08223062381852551,0.9368421052631579,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p02.jpg,0.022835394862036156,0.9368421052631579,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p03.jpg,0.05724197745013009,0.963302752293578,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p04.jpg,0.07968901846452867,0.9468085106382979,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p05.jpg,0.12521008403361344,0.912621359223301,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p06.jpg,0.07911392405063292,0.8666666666666667,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p07.jpg,0.14066985645933014,0.8936170212765957,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p08.jpg,0.09927360774818401,0.9316239316239316,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p09.jpg,0.045495093666369314,0.968421052631579,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p10.jpg,0.05975103734439834,0.9813084112149533,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p12.jpg,0.08817427385892117,0.9772727272727273,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p13.jpg,0.07149404216315307,0.9690721649484536,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p14.jpg,0.19366515837104073,0.9411764705882353,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p15.jpg,0.1040268456375839,0.9203539823008849,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p16.jpg,0.12687969924812031,0.90625,False,True,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p18.jpg,0.5802469135802469,0.408,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p19.jpg,0.23311132254995243,0.7340425531914894,False,True,False,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p20.jpg,0.43290891283055827,0.5053763440860215,False,False,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p21.jpg,0.3434038267875126,0.6153846153846154,False,True,False,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p22.jpg,0.38614800759013285,0.5434782608695652,False,True,False,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p23.jpg,0.4614003590664273,0.49,False,True,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p24.jpg,0.31444241316270566,0.5769230769230769,False,True,False,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p25.jpg,0.2523540489642185,0.7040816326530612,False,True,False,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p26.jpg,0.4107292539815591,0.5096153846153846,False,True,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p26_b.jpg,0.16764459346186086,0.8173076923076923,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p27.jpg,0.11214953271028037,0.9148936170212766,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p28.jpg,0.12477064220183487,0.8979591836734694,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p29.jpg,0.03957528957528957,0.9680851063829787,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p30.jpg,0.07246376811594203,0.963302752293578,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p31.jpg,0.13101604278074866,0.6224489795918368,True,True,False,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p32.jpg,0.047619047619047616,0.9724770642201835,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p33.jpg,0.05448717948717949,0.9747899159663865,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p34.jpg,0.035023041474654376,0.9595959595959596,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p35.jpg,0.034453781512605045,0.9719626168224299,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p36.jpg,0.09322709163346614,0.8907563025210085,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p37.jpg,0.05470249520153551,0.9680851063829787,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p39.jpg,0.15308641975308643,0.5794392523364486,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p40.jpg,0.07959743824336687,0.9693877551020408,True,True,False,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p41.jpg,0.05346187554776512,0.95,False,True,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p42.jpg,0.04335260115606936,0.9489795918367347,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p43.jpg,0.10516431924882629,0.7157894736842105,True,True,False,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p44.jpg,0.07773851590106007,0.9191919191919192,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p45.jpg,0.05887372013651877,0.9611650485436893,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p47.jpg,0.1452914798206278,0.883495145631068,True,True,True,True
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p50.jpg,0.058169375534645,0.9259259259259259,False,True,True,False
+ocr_pipeline + сливане на двете четения,lampa,lampa/lampa_p11.jpg,0.17743490838958534,0.8172043010752689,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p09.jpg,0.11507582515611062,0.9473684210526315,False,True,False,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p09_b.jpg,0.014272970561998216,0.9789473684210527,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p08.jpg,0.24455205811138014,0.6239316239316239,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p07.jpg,0.04401913875598086,0.9787234042553191,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p06.jpg,0.06091772151898734,0.9333333333333333,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p05.jpg,0.24033613445378152,0.8640776699029126,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p04.jpg,0.2575315840621963,0.8723404255319149,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p28.jpg,0.15229357798165138,0.9693877551020408,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p45.jpg,0.06228668941979522,0.9902912621359223,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p46.jpg,0.062086092715231786,0.9807692307692307,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p47.jpg,0.13183856502242153,0.912621359223301,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p48.jpg,0.06588003933136677,0.96875,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p49.jpg,0.01364522417153996,0.9791666666666666,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p50.jpg,0.0872540633019675,0.7685185185185185,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p02.jpg,0.23882017126546146,0.7263157894736842,False,True,False,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p36.jpg,0.17370517928286852,0.7815126050420168,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p26.jpg,0.03185247275775356,0.9903846153846154,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p37.jpg,0.19001919385796545,0.9042553191489362,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p38.jpg,0.3522504892367906,0.9052631578947369,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p39.jpg,0.08559670781893004,0.9252336448598131,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p03.jpg,0.15177797051170858,0.9724770642201835,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p11.jpg,0.3326904532304725,0.5483870967741935,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p01.jpg,0.16540642722117202,0.8210526315789474,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p20.jpg,0.4642507345739471,0.5268817204301075,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p21.jpg,0.1701913393756294,0.7912087912087912,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p22.jpg,0.023719165085388995,0.9347826086956522,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p14.jpg,0.046153846153846156,0.9313725490196079,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p13.jpg,0.19523373052245646,0.845360824742268,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p43.jpg,0.35774647887323946,0.6631578947368421,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p42.jpg,0.20423892100192678,0.7244897959183674,False,False,False,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p10.jpg,0.11535269709543569,0.9532710280373832,True,True,False,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p12.jpg,0.08921161825726141,0.9886363636363636,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p44.jpg,0.3127208480565371,0.6565656565656566,True,False,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p25.jpg,0.1977401129943503,0.7857142857142857,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p15.jpg,0.06795302013422819,0.9823008849557522,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p32.jpg,0.05829228243021346,0.963302752293578,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p33.jpg,0.19391025641025642,0.8571428571428571,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p34.jpg,0.055299539170506916,0.9696969696969697,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p35.jpg,0.14453781512605043,0.9252336448598131,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p31.jpg,0.1140819964349376,0.9183673469387755,True,True,False,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p18.jpg,0.42052469135802467,0.488,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p19.jpg,0.3558515699333968,0.7553191489361702,True,True,False,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p16.jpg,0.3731203007518797,0.5208333333333334,False,True,False,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p17.jpg,0.3314191960623462,0.5454545454545454,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p41.jpg,0.4145486415425066,0.95,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p24.jpg,0.2970749542961609,0.9230769230769231,True,False,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p27.jpg,0.19158878504672897,0.8723404255319149,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p23.jpg,0.3357271095152603,0.7,False,True,True,False
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p40.jpg,0.2598353156450137,0.8061224489795918,True,True,False,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p29.jpg,0.2548262548262548,0.8404255319148937,True,True,True,True
+ocr_pipeline + сливане на двете четения,namachkani,namachkani/namachkani_p30.jpg,0.2576489533011272,0.7064220183486238,False,True,True,False

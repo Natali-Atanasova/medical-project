@@ -1,0 +1,578 @@
+[
+ {
+  "mask": false,
+  "model": "word_nb",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 5.1172027587890625,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_nb",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 8.247128248214722,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_lr",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 1.9167959690093994,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_lr",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 11.579388618469238,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_svm",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 1.665318489074707,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_svm",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 9.989380836486816,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_rf",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 0.9931972789115646,
+  "real_f1": 0.9931908980371721,
+  "ci": [
+   0.9624751101221807,
+   0.9987981725796733
+  ],
+  "secs": 3.2087323665618896,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "word_rf",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 25.897034883499146,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_nb",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 12.784322500228882,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_nb",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 41.88962531089783,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_lr",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 12.975367307662964,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_lr",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 48.881267070770264,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_svm",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 10.983368158340454,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_svm",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 40.81373858451843,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_rf",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 0.9795918367346939,
+  "real_f1": 0.9793706330890877,
+  "ci": [
+   0.9417197862349445,
+   0.9930356128061688
+  ],
+  "secs": 12.351004600524902,
+  "by_cond": {
+   "honor400plus_dnevna": 0.98,
+   "honor400plus_lampa": 0.9565217391304348,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": false,
+  "model": "char_rf",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 79.67726492881775,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_nb",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 1.1770353317260742,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_nb",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 0.9931972789115646,
+  "real_f1": 0.9931908980371721,
+  "ci": [
+   0.9624751101221807,
+   0.9987981725796733
+  ],
+  "secs": 9.36259388923645,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_lr",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 1.60557222366333,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_lr",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 0.9931972789115646,
+  "real_f1": 0.9931908980371721,
+  "ci": [
+   0.9624751101221807,
+   0.9987981725796733
+  ],
+  "secs": 8.71080756187439,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_svm",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 1.20188570022583,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_svm",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 0.9931972789115646,
+  "real_f1": 0.9931908980371721,
+  "ci": [
+   0.9624751101221807,
+   0.9987981725796733
+  ],
+  "secs": 7.837377309799194,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_rf",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 0.9795918367346939,
+  "real_f1": 0.9798380457616532,
+  "ci": [
+   0.9417197862349445,
+   0.9930356128061688
+  ],
+  "secs": 2.6037795543670654,
+  "by_cond": {
+   "honor400plus_dnevna": 0.96,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "word_rf",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 22.724841356277466,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_nb",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 0.9931972789115646,
+  "real_f1": 0.9931242247031721,
+  "ci": [
+   0.9624751101221807,
+   0.9987981725796733
+  ],
+  "secs": 9.690034866333008,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 0.9782608695652174,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_nb",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 36.45524978637695,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_lr",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 10.172276258468628,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_lr",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 45.297717332839966,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_svm",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 10.388031959533691,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_svm",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 36.90707588195801,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_rf",
+  "noise": false,
+  "val_acc": 1.0,
+  "real_acc": 0.9523809523809523,
+  "real_f1": 0.9526224102753117,
+  "ci": [
+   0.9049747529263358,
+   0.9767448787932959
+  ],
+  "secs": 12.858744144439697,
+  "by_cond": {
+   "honor400plus_dnevna": 0.92,
+   "honor400plus_lampa": 0.9347826086956522,
+   "namachkani": 1.0
+  }
+ },
+ {
+  "mask": true,
+  "model": "char_rf",
+  "noise": true,
+  "val_acc": 1.0,
+  "real_acc": 1.0,
+  "real_f1": 1.0,
+  "ci": [
+   0.9745322245322244,
+   0.9999999999999999
+  ],
+  "secs": 70.56294965744019,
+  "by_cond": {
+   "honor400plus_dnevna": 1.0,
+   "honor400plus_lampa": 1.0,
+   "namachkani": 1.0
+  }
+ }
+]
