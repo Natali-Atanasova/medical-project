@@ -235,7 +235,7 @@ def capture_page(user) -> str:
           <div class='spacer'></div>
           <label class='check'><input id='autoCapture' type='checkbox' checked> авто-заснемане</label>
         </div>
-        <p class='small muted' style='margin:10px 0 0'>Live камерата работи на <b>localhost</b> или <b>HTTPS</b>.
+        <p class='small muted' style='margin:10px 0 0'>Камерата работи на <b>localhost</b> или <b>HTTPS</b>.
         Ако браузърът не дава достъп, ползвай „Качи снимка“ по-долу.</p>
         <hr>
         <label>Качи снимка вместо камера</label>
