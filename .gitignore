@@ -21,6 +21,7 @@ app/_admin.txt
 app/_search*.html
 app/_dash.html
 app/_cap.html
+app/_doc*.html
 app/_upload*.json
 
 # Истински здравни данни — НЕ в git/облак
@@ -39,4 +40,11 @@ results/samples_v1/
 
 # Лични бележки (не са част от продукта)
 Документ*
-app/_doc*.html
+
+# Междинни файлове на доклада
+reports/Доклад_Medical_Project_original.docx
+reports/report_structure.txt
+reports/assets/orig_image_*.png
+
+# Временни рендери на офис документи
+.dsh-office-*/
