@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MedDocs · публичен demo</title>
+<title>MedDocs · публично демо</title>
 <link rel="stylesheet" href="app.css">
 <style>
   .view[hidden]{display:none}
@@ -20,7 +20,7 @@
 <body>
 <div class="app">
   <aside class="sidebar" id="sidebar">
-    <div class="brand"><span class="logo">✓</span><span>MedDocs<small>ПУБЛИЧЕН UI DEMO</small></span></div>
+    <div class="brand"><span class="logo">✓</span><span>MedDocs<small>ПУБЛИЧНА ДЕМОНСТРАЦИЯ</small></span></div>
     <nav class="nav">
       <a href="#dashboard" data-view="dashboard" class="active"><span>▦</span><span>Документи</span></a>
       <a href="#capture" data-view="capture"><span>◉</span><span>Снимай</span></a>
@@ -30,7 +30,7 @@
     <div class="grow"></div>
     <div class="userbox">
       <div class="avatar">D</div>
-      <div class="who"><b>Demo доктор</b><span>статичен demo</span></div>
+      <div class="who"><b>Демо доктор</b><span>статично демо</span></div>
     </div>
   </aside>
 
@@ -39,12 +39,12 @@
       <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
       <div class="title" id="pageTitle">Документи</div>
       <div class="spacer"></div>
-      <span class="badge neutral">GitHub Pages · UI demo</span>
+      <span class="badge neutral">GitHub Pages · UI демо</span>
     </header>
 
     <main class="content">
       <div class="demo-banner">
-        <b>Това е статичен UI demo</b> — камерата, рамката и blur detection работят в браузъра.
+        <b>Това е статична UI демонстрация</b> — камерата, рамката и откриване на размазване работят в браузъра.
         OCR/качването изискват Python сървър: <a href="https://codespaces.new/Natali-Atanasova/medical-project">Codespaces</a>
         или <a href="https://github.com/Natali-Atanasova/medical-project/blob/main/DEPLOY.md">Render/Docker</a>.
         Всички данни тук са синтетични; истинските документи не са публични.
@@ -69,7 +69,7 @@
         </div>
 
         <div class="grid cols-2">
-          <div class="card"><h2>Live camera demo</h2>
+          <div class="card"><h2>Демо на камерата</h2>
             <p class="muted">Пробвай реално разпознаване на рамка и размазване. Натисни „Снимай“.</p>
             <a class="btn" href="#capture" data-view="capture">Отвори камерата</a></div>
           <div class="card"><h2>Търсене по ЕГН</h2>
@@ -82,9 +82,9 @@
           <div class="table-wrap"><table>
             <thead><tr><th>№</th><th>Пациент</th><th>Специалност</th><th>Статус</th><th>Качен</th></tr></thead>
             <tbody>
-              <tr><td><a class="doc-link" href="#document" data-doc="2">#2</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge warn">за проверка</span></td><td class="muted small">demo</td></tr>
-              <tr><td><a class="doc-link" href="#document" data-doc="1">#1</a></td><td>—</td><td>друго / неясно</td><td><span class="badge warn">за проверка</span></td><td class="muted small">demo</td></tr>
-              <tr><td><a class="doc-link" href="#document" data-doc="5">#5</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge ok">готово</span></td><td class="muted small">demo</td></tr>
+              <tr><td><a class="doc-link" href="#document" data-doc="2">#2</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge warn">за проверка</span></td><td class="muted small">демо</td></tr>
+              <tr><td><a class="doc-link" href="#document" data-doc="1">#1</a></td><td>—</td><td>друго / неясно</td><td><span class="badge warn">за проверка</span></td><td class="muted small">демо</td></tr>
+              <tr><td><a class="doc-link" href="#document" data-doc="5">#5</a></td><td>Катя Радославова Бонева</td><td>Ендокринология</td><td><span class="badge ok">готово</span></td><td class="muted small">демо</td></tr>
             </tbody>
           </table></div>
         </div>
@@ -127,12 +127,12 @@
           <aside class="card tips">
             <h2>Как да снимаш</h2>
             <ol><li>Листът да е в рамката, без да излиза.</li><li>Равномерна светлина; без сянка от телефона.</li><li>Дръж неподвижно; изчакай зелената рамка.</li><li>Ако е размазано — натисни леко за фокус.</li></ol>
-            <div class="note"><b>Blur detection:</b> дисперсия на Лапласиан на живо. Под прага авто-заснемането не стартира.</div>
+            <div class="note"><b>Откриване на размазване:</b> дисперсия на Лапласиан на живо. Под прага авто-заснемането не стартира.</div>
           </aside>
         </div>
 
         <div class="card" id="captureResult" hidden>
-          <div class="toolbar"><h2 style="margin:0">Примерен резултат от OCR</h2><div class="spacer"></div><span class="demo-pill">demo</span></div>
+          <div class="toolbar"><h2 style="margin:0">Примерен резултат от OCR</h2><div class="spacer"></div><span class="demo-pill">демо</span></div>
           <div class="doc-sample">
             <div class="sample-img"><img class="demo-thumb" src="demo-doc.jpg" alt="синтетичен документ"></div>
             <div class="sample-text">
@@ -154,7 +154,7 @@
       <section class="view" id="view-document" hidden>
         <p><a href="#dashboard" data-view="dashboard">← Документи</a></p>
         <div class="toolbar">
-          <div><h1 style="margin:0">Документ #2</h1><div class="muted small">demo-doc.jpg · синтетичен</div></div>
+          <div><h1 style="margin:0">Документ #2</h1><div class="muted small">синтетичен пример</div></div>
           <div class="spacer"></div><span class="badge warn">за проверка</span>
         </div>
         <div class="card">
@@ -221,11 +221,11 @@ Rp. 2. Пропранолол Софарма 40 мг - 3 х 1 т. дневно</
         <div class="card"><div class="table-wrap"><table>
           <thead><tr><th>Време</th><th>Кой</th><th>Действие</th><th>Пациент</th><th>Документ</th><th>IP</th><th>Детайл</th></tr></thead>
           <tbody>
-            <tr><td class="muted small">demo</td><td>doctor</td><td><b>login</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
-            <tr><td class="muted small">demo</td><td>doctor</td><td><b>upload</b></td><td>—</td><td>2</td><td>127.0.0.1</td><td class="muted small">sha256=7b0d…</td></tr>
-            <tr><td class="muted small">demo</td><td>doctor</td><td><b>ocr_done</b></td><td>Катя Радославова Бонева</td><td>2</td><td>127.0.0.1</td><td class="muted small">egn=******4090; quality=ok</td></tr>
-            <tr><td class="muted small">demo</td><td>doctor</td><td><b>search</b></td><td>Катя Радославова Бонева</td><td>—</td><td>127.0.0.1</td><td class="muted small">last4=4090</td></tr>
-            <tr><td class="muted small">demo</td><td>admin</td><td><b>login</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
+            <tr><td class="muted small">демо</td><td>лекар</td><td><b>вход</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
+            <tr><td class="muted small">демо</td><td>лекар</td><td><b>качване</b></td><td>—</td><td>2</td><td>127.0.0.1</td><td class="muted small">sha256=7b0d…</td></tr>
+            <tr><td class="muted small">демо</td><td>лекар</td><td><b>OCR готово</b></td><td>Катя Радославова Бонева</td><td>2</td><td>127.0.0.1</td><td class="muted small">egn=******4090; quality=ok</td></tr>
+            <tr><td class="muted small">демо</td><td>лекар</td><td><b>търсене</b></td><td>Катя Радославова Бонева</td><td>—</td><td>127.0.0.1</td><td class="muted small">last4=4090</td></tr>
+            <tr><td class="muted small">демо</td><td>админ</td><td><b>вход</b></td><td>—</td><td>—</td><td>127.0.0.1</td><td class="muted small"></td></tr>
           </tbody>
         </table></div></div>
       </section>
